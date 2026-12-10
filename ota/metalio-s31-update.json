@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "version": "0.6.2",
+  "project": "zMuc_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "0.0.1",
+  "url": "https://zmuc.zit.io.vn/releases/v0.6.2/zMuc_metalio47_firmware.bin",
+  "sha256": "a58372b5f052dfc1309668976f1299ccd681c40b2cfcf98fbb5eb422214baa68",
+  "notes": "1. Migrated online OTA & diagnostics strictly to zmuc.zit.io.vn Edge Worker (private-repo ready)\n2. Preserves v0.6.1 smooth 16-gray GL37 reader menus & immediate sub-popups\n3. Strict full-refresh page interval & O2 rail-off anti-bleed + working UI font scaling",
+  "size": 4658912
+}
