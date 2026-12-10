@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "name": "zMuc OS",
+  "version": "0.6.2",
+  "debug_build": "zMuc OS v0.6.2",
+  "project_name": "zMuc_Metalio_S31",
+  "board": "Metalio-EINK4-Plus-S31",
+  "chip": "ESP32-S31",
+  "chip_id": 32,
+  "layout": "metalio-s31-dual-5m-v1",
+  "minimum_base_version": "0.0.1",
+  "notes": "1. Migrated online OTA & diagnostics strictly to zmuc.zit.io.vn Edge Worker (private-repo ready)\n2. Preserves v0.6.1 smooth 16-gray GL37 reader menus & immediate sub-popups\n3. Strict full-refresh page interval & O2 rail-off anti-bleed + working UI font scaling",
+  "artifacts": {
+    "app": {
+      "file": "zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.6.2/zMuc_metalio47_firmware.bin",
+      "offset": "0x10000",
+      "size": 4658912,
+      "sha256": "a58372b5f052dfc1309668976f1299ccd681c40b2cfcf98fbb5eb422214baa68"
+    },
+    "full": {
+      "file": "zMuc_metalio47_full.bin",
+      "path": "/releases/v0.6.2/zMuc_metalio47_full.bin",
+      "offset": "0x0",
+      "size": 4724448,
+      "sha256": "48c58904b11267e620aafb7508afd98844df560ff6a017c57de544c9714fec2d"
+    },
+    "bootloader": {
+      "file": "bootloader.bin",
+      "path": "/releases/v0.6.2/bootloader.bin",
+      "offset": "0x2000",
+      "size": 22448,
+      "sha256": "f64165f1a99924394269e2e1fe330ec9029fc924b06d1e1fc47fc41ec968fbc8"
+    },
+    "partitions": {
+      "file": "partitions.bin",
+      "path": "/releases/v0.6.2/partitions.bin",
+      "offset": "0x8000",
+      "size": 3072,
+      "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
+    },
+    "ota_data_initial": {
+      "file": "ota_data_initial.bin",
+      "path": "/releases/v0.6.2/ota_data_initial.bin",
+      "offset": "0xD000",
+      "size": 8192,
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    }
+  }
+}
