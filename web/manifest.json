@@ -1,47 +1,47 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "1.0.0",
-  "debug_build": "zMuc OS v1.0.0",
+  "version": "0.7.0",
+  "debug_build": "zMuc OS v0.7.0",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. zMuc OS v1.0.0: zmuc.layout Auto-Diff C Engine & PackBits RLE Home Snapshot (<=256 KiB PSRAM)\n2. Local device-only Lua bytecode cache (.zmuc/cache/bc/) + deep-UI shells (home_shell, chrome_skin, reader_chrome) with 15s live trial rollback\n3. On-Device 0-scroll Tap Hoa Store UX, VietQR creator tip modal, and Multi-Origin zmuc.zit.io.vn -> store.zit.io.vn failover",
+  "notes": "1. zMuc OS v0.7.0: zmuc.layout Auto-Diff C Engine & PackBits RLE Home Snapshot (<=256 KiB PSRAM)\n2. Local device-only Lua bytecode cache (.zmuc/cache/bc/) + deep-UI shells (home_shell, chrome_skin, reader_chrome) with 15s live trial rollback\n3. On-Device 0-scroll Tap Hoa Store UX, VietQR creator tip modal, and Multi-Origin zmuc.zit.io.vn -> store.zit.io.vn failover",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v1.0.0/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.7.0/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 4732848,
-      "sha256": "9206fb4f6f8963dd8afacee4ffa87f26ce940ffd4dcf483cb45e39782cec21cc"
+      "size": 4732864,
+      "sha256": "d0b2ef2beee27fdc361abf456ffb00b89538ccdff120c9a6b86903ae50beb679"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v1.0.0/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.7.0/zMuc_metalio47_full.bin",
       "offset": "0x0",
-      "size": 4798384,
-      "sha256": "5a278511c6a1770c3da91faafb8d83a6c1ef3cf91804a6432d74a3d610f21a14"
+      "size": 4798400,
+      "sha256": "72bcfb8be2be3dab797a4af34b7ddec6c02aed957ffdc2f82bbc683550ceac6d"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v1.0.0/bootloader.bin",
+      "path": "/releases/v0.7.0/bootloader.bin",
       "offset": "0x2000",
       "size": 22448,
       "sha256": "f64165f1a99924394269e2e1fe330ec9029fc924b06d1e1fc47fc41ec968fbc8"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v1.0.0/partitions.bin",
+      "path": "/releases/v0.7.0/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v1.0.0/ota_data_initial.bin",
+      "path": "/releases/v0.7.0/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
