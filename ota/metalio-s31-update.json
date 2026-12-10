@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.7.0",
+  "version": "0.7.5",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.7.0/zMuc_metalio47_firmware.bin",
-  "sha256": "d0b2ef2beee27fdc361abf456ffb00b89538ccdff120c9a6b86903ae50beb679",
-  "notes": "1. zMuc OS v0.7.0: zmuc.layout Auto-Diff C Engine & PackBits RLE Home Snapshot (<=256 KiB PSRAM)\n2. Local device-only Lua bytecode cache (.zmuc/cache/bc/) + deep-UI shells (home_shell, chrome_skin, reader_chrome) with 15s live trial rollback\n3. On-Device 0-scroll Tap Hoa Store UX, VietQR creator tip modal, and Multi-Origin zmuc.zit.io.vn -> store.zit.io.vn failover",
-  "size": 4732864
+  "url": "https://zmuc.zit.io.vn/releases/v0.7.5/zMuc_metalio47_firmware.bin",
+  "sha256": "96ba771d307edf1080a9d12241785b09f58d2ab673c7e078d0de361bde32aa02",
+  "notes": "1. zMuc OS v0.7.5: Wave 5 Multi-Registry UI & Static CDN failover (/sdcard/.zmuc/registries.json), HAL standardization (zapp_board.h), and Board Porting Guide\n2. Includes Wave 1-4 core: zmuc-core Rust/WASM, Reader Hooks v4, Resource Packs, Native PSRAM Modules (.zelf) + Ed25519 & Symbol Whitelist ABI\n3. Shared zmuc-core ABI & modular optional app stubs across ESP-IDF v6.1 firmware & macOS zonhand_sim",
+  "size": 4584576
 }
