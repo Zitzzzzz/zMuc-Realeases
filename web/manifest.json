@@ -1,47 +1,47 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.4",
-  "debug_build": "zMuc OS v0.8.4",
+  "version": "0.8.5",
+  "debug_build": "zMuc OS v0.8.5",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. zMuc OS v0.8.4 (Wave 4 Golden 1:1 Release): Kiểm định Pixel-Diff 3 tầng tự động (zTore Studio PNG <-> Lua WASM PNG <-> zonhand_sim PNG) cho đủ 15 widget x 34 biến thể x 6 bề mặt hợp nhất và Đảo mực\n2. Xác nhận reactive diff Wi-Fi/Đèn nền (> 0%), Swipe L->R mở Ngăn kéo trái (> 10%), Standby/Wake (> 10% & phục hồi 0.02%), 0 lỗi [E] / fvar / -1%, RISC-V ELF & Rust ABI v6 chuẩn vàng ESP-IDF v6.1\n3. Đồng bộ hệ sinh thái Z-Truyen (api_version: 6, contract_rev v0.8.4), Cloudflare Edge & Tạp Hóa Mực OP11",
+  "notes": "1. zMuc OS v0.8.5 (Quiet Gallery v2 & Wi-Fi Roaming Release): Sửa lỗi lưu mật khẩu Wi-Fi vào NVS, bổ sung danh sách 6 mạng & tự động quét roaming, sửa mất chữ nút Ẩn/Hiện mật khẩu\n2. Thiết kế lại UI/UX Quiet Gallery v2 cho Kệ sách, Chợ làm màu (Tạp Hóa Mực), Thiết lập, Trình đọc sách, Không Gian Mực và Thanh Dock 5 nút đồng bộ 2 chiều 1:1 zTore Studio <-> Lua WASM <-> zMuc OS\n3. Hỗ trợ Đảo mực toàn hệ thống (Light + Dark theme_pack_v2), hồi phục theme khi khởi động, tuân thủ chuẩn vàng ESP-IDF v6.1 & đồng bộ Z-Truyen (api_version: 6)",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.4/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.5/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 4606592,
-      "sha256": "f7cbb4232ba96e6de2e435e06579dfbbbb447c164605df864e6b8c7979b2ff0d"
+      "size": 4619712,
+      "sha256": "7d27b4005a2d4ac0c74631ea7c7f74a22aa8c981b9f4d2bb30c0ccdf3e30c908"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.4/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.5/zMuc_metalio47_full.bin",
       "offset": "0x0",
-      "size": 4672128,
-      "sha256": "4ef0d62c4af7a23b1b1d5a9a8f21285157192d35d089010215815bb746545526"
+      "size": 4685248,
+      "sha256": "81690659ad39e862ff48ab28fc636354d0e116164c17b99dd956b91df453b6a9"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.4/bootloader.bin",
+      "path": "/releases/v0.8.5/bootloader.bin",
       "offset": "0x2000",
       "size": 22448,
       "sha256": "f64165f1a99924394269e2e1fe330ec9029fc924b06d1e1fc47fc41ec968fbc8"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.4/partitions.bin",
+      "path": "/releases/v0.8.5/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.4/ota_data_initial.bin",
+      "path": "/releases/v0.8.5/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
