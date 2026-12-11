@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.0",
+  "version": "0.8.4",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.0/zMuc_metalio47_firmware.bin",
-  "sha256": "9b79b2696c7b090a3e013967d70821a6123b24e8a7434648f6cf4d84045498cc",
-  "notes": "1. zMuc OS v0.8.0: Visual Studio v5, Flagship Home v2 & Configurable 3..5 Dock, 3-Role SD Fonts, 6-Surface Mix & Match (theme_pack_v2), and 34 Widget Variants\n2. Includes Wave 1-5 core: zmuc-core Rust/WASM (api_version 1..5), Reader Hooks v4, Multi-Registry & Static CDN failover\n3. Shared zmuc-core ABI & modular stubs across ESP-IDF v6.1 firmware, macOS zonhand_sim, and Z-Truyen",
-  "size": 4570144
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.4/zMuc_metalio47_firmware.bin",
+  "sha256": "f7cbb4232ba96e6de2e435e06579dfbbbb447c164605df864e6b8c7979b2ff0d",
+  "notes": "1. zMuc OS v0.8.4 (Wave 4 Golden 1:1 Release): Kiểm định Pixel-Diff 3 tầng tự động (zTore Studio PNG <-> Lua WASM PNG <-> zonhand_sim PNG) cho đủ 15 widget x 34 biến thể x 6 bề mặt hợp nhất và Đảo mực\n2. Xác nhận reactive diff Wi-Fi/Đèn nền (> 0%), Swipe L->R mở Ngăn kéo trái (> 10%), Standby/Wake (> 10% & phục hồi 0.02%), 0 lỗi [E] / fvar / -1%, RISC-V ELF & Rust ABI v6 chuẩn vàng ESP-IDF v6.1\n3. Đồng bộ hệ sinh thái Z-Truyen (api_version: 6, contract_rev v0.8.4), Cloudflare Edge & Tạp Hóa Mực OP11",
+  "size": 4606592
 }
