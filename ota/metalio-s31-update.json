@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.4",
+  "version": "0.8.5",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.4/zMuc_metalio47_firmware.bin",
-  "sha256": "f7cbb4232ba96e6de2e435e06579dfbbbb447c164605df864e6b8c7979b2ff0d",
-  "notes": "1. zMuc OS v0.8.4 (Wave 4 Golden 1:1 Release): Kiểm định Pixel-Diff 3 tầng tự động (zTore Studio PNG <-> Lua WASM PNG <-> zonhand_sim PNG) cho đủ 15 widget x 34 biến thể x 6 bề mặt hợp nhất và Đảo mực\n2. Xác nhận reactive diff Wi-Fi/Đèn nền (> 0%), Swipe L->R mở Ngăn kéo trái (> 10%), Standby/Wake (> 10% & phục hồi 0.02%), 0 lỗi [E] / fvar / -1%, RISC-V ELF & Rust ABI v6 chuẩn vàng ESP-IDF v6.1\n3. Đồng bộ hệ sinh thái Z-Truyen (api_version: 6, contract_rev v0.8.4), Cloudflare Edge & Tạp Hóa Mực OP11",
-  "size": 4606592
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.5/zMuc_metalio47_firmware.bin",
+  "sha256": "7d27b4005a2d4ac0c74631ea7c7f74a22aa8c981b9f4d2bb30c0ccdf3e30c908",
+  "notes": "1. zMuc OS v0.8.5 (Quiet Gallery v2 & Wi-Fi Roaming Release): Sửa lỗi lưu mật khẩu Wi-Fi vào NVS, bổ sung danh sách 6 mạng & tự động quét roaming, sửa mất chữ nút Ẩn/Hiện mật khẩu\n2. Thiết kế lại UI/UX Quiet Gallery v2 cho Kệ sách, Chợ làm màu (Tạp Hóa Mực), Thiết lập, Trình đọc sách, Không Gian Mực và Thanh Dock 5 nút đồng bộ 2 chiều 1:1 zTore Studio <-> Lua WASM <-> zMuc OS\n3. Hỗ trợ Đảo mực toàn hệ thống (Light + Dark theme_pack_v2), hồi phục theme khi khởi động, tuân thủ chuẩn vàng ESP-IDF v6.1 & đồng bộ Z-Truyen (api_version: 6)",
+  "size": 4619712
 }
