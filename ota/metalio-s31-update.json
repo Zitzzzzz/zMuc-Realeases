@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.5",
+  "version": "0.8.6",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.5/zMuc_metalio47_firmware.bin",
-  "sha256": "7d27b4005a2d4ac0c74631ea7c7f74a22aa8c981b9f4d2bb30c0ccdf3e30c908",
-  "notes": "1. zMuc OS v0.8.5 (Quiet Gallery v2 & Wi-Fi Roaming Release): Sửa lỗi lưu mật khẩu Wi-Fi vào NVS, bổ sung danh sách 6 mạng & tự động quét roaming, sửa mất chữ nút Ẩn/Hiện mật khẩu\n2. Thiết kế lại UI/UX Quiet Gallery v2 cho Kệ sách, Chợ làm màu (Tạp Hóa Mực), Thiết lập, Trình đọc sách, Không Gian Mực và Thanh Dock 5 nút đồng bộ 2 chiều 1:1 zTore Studio <-> Lua WASM <-> zMuc OS\n3. Hỗ trợ Đảo mực toàn hệ thống (Light + Dark theme_pack_v2), hồi phục theme khi khởi động, tuân thủ chuẩn vàng ESP-IDF v6.1 & đồng bộ Z-Truyen (api_version: 6)",
-  "size": 4619712
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.6/zMuc_metalio47_firmware.bin",
+  "sha256": "c6666f9ba53277f1da3cf594354ee773c71fe959dad6d02a4afe9701f84acc56",
+  "notes": "1. zMuc OS v0.8.6 (Không Gian Mực v2 Pha 1 & Chống Chảy Mực): Đồng bộ bìa sách thật ZIC1 (176x240 4-bit PackBits RLE, HEAD chống tải trùng, LRU 500 bìa /sdcard/.zonhand/ink_covers/), bình luận 1 cấp <= 200 chữ & huy hiệu người đọc từ Hộp Kho Báu 100 huy hiệu\n2. Khắc phục triệt để lỗi chảy mực / dồn nét chữ khi lật trang nhanh trong Trình đọc: bảo vệ 2 frame hold cuối của vendor trên e0470_waveform_white_boost, giữ 1 xung sáng duy nhất trên TextTurn, ngắt drive EPD sau Pha 1 O2, chuyển mặc định Lật trang sang Mịn 1 pha GL37 & giới hạn làm sạch ban đêm <= 6 trang\n3. Tuân thủ 100% Quiet Gallery v2 (Light + Dark Đảo mực), chuẩn vàng ESP-IDF v6.1 (PROJECT_NAME=\"zMuc_Metalio_S31\", 256 KiB NVS @ 0xFB0000) & đồng bộ Z-Truyen (api_version: 6)",
+  "size": 4634144
 }
