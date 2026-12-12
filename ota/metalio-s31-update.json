@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.10",
+  "version": "0.8.11",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.10/zMuc_metalio47_firmware.bin",
-  "sha256": "cd2c5f63c36b3b89a96240bc230824b62e9b01c0d54297f5fc39d4fa51646044",
-  "notes": "1. zMuc OS v0.8.10: Tinh chỉnh icon vòng pin & Wi-Fi thanh trạng thái mảnh sắc nét trên nền E-Ink\n2. Thiết kế lại Control Menu 3x2 icon Tabler cùng 2 thanh trượt độ sáng/ấm ngang, đường phân cách & handle đồng bộ theme\n3. Thiết kế lại Home với lời chào Playfair Display lớn, huy hiệu đồng bộ Hộp Kho Báu, giờ/% pin giãn cách đều và halftone góc poster rõ nét\n4. Nhúng sẵn bộ 100 huy hiệu nén zlib hiển thị hình ảnh thật thay vì số thứ tự khi chưa có gói trên thẻ SD\n5. Sửa lỗi lệch chữ Chương ở trình đọc: giữ đúng tiền tố & tên chương gốc, phóng to tiêu đề cùng thanh nhấn trái và Drop Cap 2 dòng đầu đoạn",
-  "size": 4718416
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.11/zMuc_metalio47_firmware.bin",
+  "sha256": "4c6a8c7270c3e394074401ac99d63222ffe9e7ef679f3fd9cfe0479cd6f387ba",
+  "notes": "1. zMuc OS v0.8.11: Đồng bộ kích thước icon thanh Dock Home bằng các màn hình khác & làm vòng pin mở khuyết đúng phần pin hụt\n2. Tinh chỉnh Home: căn thẳng lề trái Lời chào / Giờ & pin / Thanh ngày, thu hẹp giãn chữ lời chào để vừa 1 dòng, đưa con triện huy hiệu phóng to nằm dưới chữ C, bỏ viền vuông & nhấn không viền vuông, tăng độ xám +2 bậc\n3. Trình đọc: phóng to CHƯƠNG, tiêu đề chương và chữ Drop Cap 2 dòng đầu đoạn\n4. Thanh Control: nét icon mảnh hơn, đổi icon nhiệt độ màu trăng ấm, thêm nút Tắt âm nhanh, khóa cảm ứng chỉ áp dụng trong trình đọc và vẫn vuốt trên xuống mở khóa được\n5. Đưa Kệ sách & Thiết lập xuống đáy Lối tắt, bỏ viền các nút Trước/Sau toàn hệ thống, đổi Đọc - Nghe - Nói thành Nghe sách & AI, phóng to chữ thiết lập con và thêm 3 icon mở nhanh Wi-Fi / Cập nhật / Giao diện",
+  "size": 4728256
 }
