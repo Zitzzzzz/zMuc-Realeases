@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.12",
+  "version": "0.8.13",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.12/zMuc_metalio47_firmware.bin",
-  "sha256": "bc000368980670296b043cdc2928c143a30bfeb43b2f8299ba8600e78b6440ce",
-  "notes": "1. Trình đọc v0.8.12: Nhấn giữ đoạn văn mở popup Highlight & Ghi chú (Gạch chân/Xám nhạt/Xám vừa, Hỏi AI, Chia sẻ Mực, Đọc TTS); chạm góc phải trên xếp góc đánh dấu & mở bảng Dấu trang/Ghi chú 2 tab rõ nét\n2. Khắc phục triệt để slider Giãn dòng (110–220% từng 5%) ưu tiên thiết lập người dùng; chống race FreeType Core0/Core1 gây văng/reset khi đọc & khôi phục ảnh bìa Home sau khởi động lại\n3. Phóng to chữ CHƯƠNG (34px), căn chữ Drop Cap chuẩn 2 dòng bỏ 4 góc L, bỏ dòng Còn X phút ở chân trang\n4. Home & Dock: Đưa con triện huy hiệu sang trái ~1/5 mép màn hình; đồng bộ kích thước/kiểu icon Dock 48px xuyên suốt Home — Mực — Màu\n5. Cử chỉ & Thanh trạng thái: Thêm mục Cử chỉ vuốt chuyển trang trong Thiết lập (khóa vuốt lên/xuống chuyển trang ở Thiết lập để cuộn danh sách); thống nhất góc trái trên HH:MM & XX% kèm icon Wi-Fi/tia chớp mảnh và — Tên truyện trong Trình đọc",
-  "size": 4738864
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.13/zMuc_metalio47_firmware.bin",
+  "sha256": "c3ac2bcd246881a8c6e6d22d836d8a0fa49224cd2fa4ca7088eb27535bc25c12",
+  "notes": "1. Cử chỉ Toàn cục: Vuốt cạnh phải màn hình sang trái để quay lại (Back) xuyên suốt zMuc OS\n2. Highlight & Ghi chú v2: Nhấn giữ chọn từng từ kèm 2 con nháy kéo đầu/cuối tùy chọn chính xác cụm từ/đoạn và mở popup Thao tác; chạm vào highlight cũ để chỉnh sửa nhanh\n3. Trình đọc & Trang sách: Tăng cỡ chữ giờ/% pin trên thanh trạng thái; tên truyện căn phải rõ nét, thanh mảnh; đưa thanh tiến trình mảnh kèm dot nhỏ lên trên, bên dưới 3 cột (Chương | Tr./ch | %); bổ sung Cài đặt - Trang sách tùy biến toàn diện chân trang\n4. Giao diện Toàn cục: Thêm đường ngăn mảnh trên dock; đưa Wi-Fi & Bluetooth lên góc phải status bar; đồng bộ độ nét icon thanh mảnh toàn hệ thống; làm mới icon khóa xoay; thêm nút Bluetooth, thanh kéo Âm lượng & nhấn giữ Wi-Fi/BT mở nhanh cài đặt trong Control Menu; tăng cỡ & độ đậm huy hiệu Home x1.5 (chữ Chào đè ~1/5)\n5. Sửa triệt để lỗi khởi động lại FW khi đang đọc sách (cách ly progressive layout Core 0 + mutex khi hit-test/highlight/xóa cache)",
+  "size": 4753360
 }
