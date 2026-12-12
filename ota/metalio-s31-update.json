@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.6",
+  "version": "0.8.7",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.6/zMuc_metalio47_firmware.bin",
-  "sha256": "c6666f9ba53277f1da3cf594354ee773c71fe959dad6d02a4afe9701f84acc56",
-  "notes": "1. zMuc OS v0.8.6 (Không Gian Mực v2 Pha 1 & Chống Chảy Mực): Đồng bộ bìa sách thật ZIC1 (176x240 4-bit PackBits RLE, HEAD chống tải trùng, LRU 500 bìa /sdcard/.zonhand/ink_covers/), bình luận 1 cấp <= 200 chữ & huy hiệu người đọc từ Hộp Kho Báu 100 huy hiệu\n2. Khắc phục triệt để lỗi chảy mực / dồn nét chữ khi lật trang nhanh trong Trình đọc: bảo vệ 2 frame hold cuối của vendor trên e0470_waveform_white_boost, giữ 1 xung sáng duy nhất trên TextTurn, ngắt drive EPD sau Pha 1 O2, chuyển mặc định Lật trang sang Mịn 1 pha GL37 & giới hạn làm sạch ban đêm <= 6 trang\n3. Tuân thủ 100% Quiet Gallery v2 (Light + Dark Đảo mực), chuẩn vàng ESP-IDF v6.1 (PROJECT_NAME=\"zMuc_Metalio_S31\", 256 KiB NVS @ 0xFB0000) & đồng bộ Z-Truyen (api_version: 6)",
-  "size": 4634144
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.7/zMuc_metalio47_firmware.bin",
+  "sha256": "ca4bcae2fb168e02b9c109d96163f675e393bf04e40c3e6176c88aebfbf29c13",
+  "notes": "1. zMuc OS v0.8.7 (Bảo Vệ Pin Toàn Diện & Chế Độ Siêu Tiết Kiệm Pin): Sửa triệt để các lỗi ngốn pin qua đêm (tắt reset đồng hồ Wi-Fi khi lật trang, giới hạn IDLE Wi-Fi WIFI_PS_MAX_MODEM, cho phép tắt nguồn đúng hẹn cả khi bật Nhấc máy / thiếu SD checkpoint, kéo dài light-sleep slice 300s-900s, tắt hẳn BH1098G BT audio khi khóa màn hình, hạ nhịp quét CPU nhàn rỗi 80-120ms & bật CPU DFS 40-320MHz)\n2. Chế độ Siêu tiết kiệm pin — Chỉ đọc sách (Cài đặt > Pin & Giấc ngủ + biểu tượng Pixelarticons thanh trạng thái): ngắt Wi-Fi, BLE, BT âm thanh, lật cổ tay, rung, đồng bộ nền để đi sâu đọc sách\n3. Trình Quản Lý Pin Mực Lua (pin-muc, mã 100029, cài sẵn offline) & BQ27220 Telemetry: hiển thị sức khỏe SOH %, dòng sạc/xả mA, chu kỳ sạc, thời gian sạc đầy, hao pin qua đêm %/h & ước tính thời lượng đọc/chờ\n4. Khắc phục lỗi Không Gian Mực v2 chưa hiển thị bìa sách thật ZIC1 khi xem feed / chi tiết / đăng bài từ Trình đọc",
+  "size": 4659200
 }
