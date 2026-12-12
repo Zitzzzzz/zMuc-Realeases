@@ -1,47 +1,47 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.12",
-  "debug_build": "zMuc OS v0.8.12",
+  "version": "0.8.13",
+  "debug_build": "zMuc OS v0.8.13",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. Trình đọc v0.8.12: Nhấn giữ đoạn văn mở popup Highlight & Ghi chú (Gạch chân/Xám nhạt/Xám vừa, Hỏi AI, Chia sẻ Mực, Đọc TTS); chạm góc phải trên xếp góc đánh dấu & mở bảng Dấu trang/Ghi chú 2 tab rõ nét\n2. Khắc phục triệt để slider Giãn dòng (110–220% từng 5%) ưu tiên thiết lập người dùng; chống race FreeType Core0/Core1 gây văng/reset khi đọc & khôi phục ảnh bìa Home sau khởi động lại\n3. Phóng to chữ CHƯƠNG (34px), căn chữ Drop Cap chuẩn 2 dòng bỏ 4 góc L, bỏ dòng Còn X phút ở chân trang\n4. Home & Dock: Đưa con triện huy hiệu sang trái ~1/5 mép màn hình; đồng bộ kích thước/kiểu icon Dock 48px xuyên suốt Home — Mực — Màu\n5. Cử chỉ & Thanh trạng thái: Thêm mục Cử chỉ vuốt chuyển trang trong Thiết lập (khóa vuốt lên/xuống chuyển trang ở Thiết lập để cuộn danh sách); thống nhất góc trái trên HH:MM & XX% kèm icon Wi-Fi/tia chớp mảnh và — Tên truyện trong Trình đọc",
+  "notes": "1. Cử chỉ Toàn cục: Vuốt cạnh phải màn hình sang trái để quay lại (Back) xuyên suốt zMuc OS\n2. Highlight & Ghi chú v2: Nhấn giữ chọn từng từ kèm 2 con nháy kéo đầu/cuối tùy chọn chính xác cụm từ/đoạn và mở popup Thao tác; chạm vào highlight cũ để chỉnh sửa nhanh\n3. Trình đọc & Trang sách: Tăng cỡ chữ giờ/% pin trên thanh trạng thái; tên truyện căn phải rõ nét, thanh mảnh; đưa thanh tiến trình mảnh kèm dot nhỏ lên trên, bên dưới 3 cột (Chương | Tr./ch | %); bổ sung Cài đặt - Trang sách tùy biến toàn diện chân trang\n4. Giao diện Toàn cục: Thêm đường ngăn mảnh trên dock; đưa Wi-Fi & Bluetooth lên góc phải status bar; đồng bộ độ nét icon thanh mảnh toàn hệ thống; làm mới icon khóa xoay; thêm nút Bluetooth, thanh kéo Âm lượng & nhấn giữ Wi-Fi/BT mở nhanh cài đặt trong Control Menu; tăng cỡ & độ đậm huy hiệu Home x1.5 (chữ Chào đè ~1/5)\n5. Sửa triệt để lỗi khởi động lại FW khi đang đọc sách (cách ly progressive layout Core 0 + mutex khi hit-test/highlight/xóa cache)",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.12/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.13/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 4738864,
-      "sha256": "bc000368980670296b043cdc2928c143a30bfeb43b2f8299ba8600e78b6440ce"
+      "size": 4753360,
+      "sha256": "c3ac2bcd246881a8c6e6d22d836d8a0fa49224cd2fa4ca7088eb27535bc25c12"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.12/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.13/zMuc_metalio47_full.bin",
       "offset": "0x0",
-      "size": 4804400,
-      "sha256": "092bab2c3f98f63a21b8e063350df6dfacf7e69c4f1fdd4c93dc8754a4e55fe6"
+      "size": 4818896,
+      "sha256": "c694f62224b082ecbf080466f8db0f766d591c377a0fb383f1a8fe7f6f0eaf0d"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.12/bootloader.bin",
+      "path": "/releases/v0.8.13/bootloader.bin",
       "offset": "0x2000",
       "size": 22448,
       "sha256": "f001e91c7c11823507a0e8049a33abbb7f2d966b4554099ef7b366dcdbb3532e"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.12/partitions.bin",
+      "path": "/releases/v0.8.13/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.12/ota_data_initial.bin",
+      "path": "/releases/v0.8.13/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
