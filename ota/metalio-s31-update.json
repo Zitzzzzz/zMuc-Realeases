@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.9",
+  "version": "0.8.10",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.9/zMuc_metalio47_firmware.bin",
-  "sha256": "e3567fc60150847ff9516ccb831835b3d356dd5bd0a5e28b3964b85870646d9d",
-  "notes": "1. zMuc OS v0.8.9: Biểu tượng pin dạng vòng tròn kiểu iPhone Duo — vòng báo mức pin, bên trong hiện sóng Wi-Fi khi đã kết nối hoặc số % pin khi ngoại tuyến\n2. Cử chỉ toàn cục cho mọi giao diện: vuốt từ cạnh trái mở ngăn kéo nhanh, vuốt lên vào Kệ, vuốt xuống vào Thiết lập (trang có cuộn/bàn phím và trình đọc giữ cử chỉ riêng)\n3. Chữ phụ và nét trang trí đậm thêm ~3 bậc xám, rõ hơn trên màn E-Ink\n4. Sửa nút đang chọn bị trắng trơn khi làm mới nhanh; bỏ hiệu ứng 4 góc chữ L trên nút\n5. Sửa Chợ không kết nối được máy chủ: chờ Wi-Fi khởi động đủ lâu, không thử lặp từng mirror khi chưa có mạng và hiện lỗi cụ thể",
-  "size": 4660416
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.10/zMuc_metalio47_firmware.bin",
+  "sha256": "cd2c5f63c36b3b89a96240bc230824b62e9b01c0d54297f5fc39d4fa51646044",
+  "notes": "1. zMuc OS v0.8.10: Tinh chỉnh icon vòng pin & Wi-Fi thanh trạng thái mảnh sắc nét trên nền E-Ink\n2. Thiết kế lại Control Menu 3x2 icon Tabler cùng 2 thanh trượt độ sáng/ấm ngang, đường phân cách & handle đồng bộ theme\n3. Thiết kế lại Home với lời chào Playfair Display lớn, huy hiệu đồng bộ Hộp Kho Báu, giờ/% pin giãn cách đều và halftone góc poster rõ nét\n4. Nhúng sẵn bộ 100 huy hiệu nén zlib hiển thị hình ảnh thật thay vì số thứ tự khi chưa có gói trên thẻ SD\n5. Sửa lỗi lệch chữ Chương ở trình đọc: giữ đúng tiền tố & tên chương gốc, phóng to tiêu đề cùng thanh nhấn trái và Drop Cap 2 dòng đầu đoạn",
+  "size": 4718416
 }
