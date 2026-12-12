@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.11",
+  "version": "0.8.12",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.11/zMuc_metalio47_firmware.bin",
-  "sha256": "4c6a8c7270c3e394074401ac99d63222ffe9e7ef679f3fd9cfe0479cd6f387ba",
-  "notes": "1. zMuc OS v0.8.11: Đồng bộ kích thước icon thanh Dock Home bằng các màn hình khác & làm vòng pin mở khuyết đúng phần pin hụt\n2. Tinh chỉnh Home: căn thẳng lề trái Lời chào / Giờ & pin / Thanh ngày, thu hẹp giãn chữ lời chào để vừa 1 dòng, đưa con triện huy hiệu phóng to nằm dưới chữ C, bỏ viền vuông & nhấn không viền vuông, tăng độ xám +2 bậc\n3. Trình đọc: phóng to CHƯƠNG, tiêu đề chương và chữ Drop Cap 2 dòng đầu đoạn\n4. Thanh Control: nét icon mảnh hơn, đổi icon nhiệt độ màu trăng ấm, thêm nút Tắt âm nhanh, khóa cảm ứng chỉ áp dụng trong trình đọc và vẫn vuốt trên xuống mở khóa được\n5. Đưa Kệ sách & Thiết lập xuống đáy Lối tắt, bỏ viền các nút Trước/Sau toàn hệ thống, đổi Đọc - Nghe - Nói thành Nghe sách & AI, phóng to chữ thiết lập con và thêm 3 icon mở nhanh Wi-Fi / Cập nhật / Giao diện",
-  "size": 4728256
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.12/zMuc_metalio47_firmware.bin",
+  "sha256": "bc000368980670296b043cdc2928c143a30bfeb43b2f8299ba8600e78b6440ce",
+  "notes": "1. Trình đọc v0.8.12: Nhấn giữ đoạn văn mở popup Highlight & Ghi chú (Gạch chân/Xám nhạt/Xám vừa, Hỏi AI, Chia sẻ Mực, Đọc TTS); chạm góc phải trên xếp góc đánh dấu & mở bảng Dấu trang/Ghi chú 2 tab rõ nét\n2. Khắc phục triệt để slider Giãn dòng (110–220% từng 5%) ưu tiên thiết lập người dùng; chống race FreeType Core0/Core1 gây văng/reset khi đọc & khôi phục ảnh bìa Home sau khởi động lại\n3. Phóng to chữ CHƯƠNG (34px), căn chữ Drop Cap chuẩn 2 dòng bỏ 4 góc L, bỏ dòng Còn X phút ở chân trang\n4. Home & Dock: Đưa con triện huy hiệu sang trái ~1/5 mép màn hình; đồng bộ kích thước/kiểu icon Dock 48px xuyên suốt Home — Mực — Màu\n5. Cử chỉ & Thanh trạng thái: Thêm mục Cử chỉ vuốt chuyển trang trong Thiết lập (khóa vuốt lên/xuống chuyển trang ở Thiết lập để cuộn danh sách); thống nhất góc trái trên HH:MM & XX% kèm icon Wi-Fi/tia chớp mảnh và — Tên truyện trong Trình đọc",
+  "size": 4738864
 }
