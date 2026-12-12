@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.13",
+  "version": "0.8.14",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.13/zMuc_metalio47_firmware.bin",
-  "sha256": "c3ac2bcd246881a8c6e6d22d836d8a0fa49224cd2fa4ca7088eb27535bc25c12",
-  "notes": "1. Cử chỉ Toàn cục: Vuốt cạnh phải màn hình sang trái để quay lại (Back) xuyên suốt zMuc OS\n2. Highlight & Ghi chú v2: Nhấn giữ chọn từng từ kèm 2 con nháy kéo đầu/cuối tùy chọn chính xác cụm từ/đoạn và mở popup Thao tác; chạm vào highlight cũ để chỉnh sửa nhanh\n3. Trình đọc & Trang sách: Tăng cỡ chữ giờ/% pin trên thanh trạng thái; tên truyện căn phải rõ nét, thanh mảnh; đưa thanh tiến trình mảnh kèm dot nhỏ lên trên, bên dưới 3 cột (Chương | Tr./ch | %); bổ sung Cài đặt - Trang sách tùy biến toàn diện chân trang\n4. Giao diện Toàn cục: Thêm đường ngăn mảnh trên dock; đưa Wi-Fi & Bluetooth lên góc phải status bar; đồng bộ độ nét icon thanh mảnh toàn hệ thống; làm mới icon khóa xoay; thêm nút Bluetooth, thanh kéo Âm lượng & nhấn giữ Wi-Fi/BT mở nhanh cài đặt trong Control Menu; tăng cỡ & độ đậm huy hiệu Home x1.5 (chữ Chào đè ~1/5)\n5. Sửa triệt để lỗi khởi động lại FW khi đang đọc sách (cách ly progressive layout Core 0 + mutex khi hit-test/highlight/xóa cache)",
-  "size": 4753360
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.14/zMuc_metalio47_firmware.bin",
+  "sha256": "8dc1edbe1da4f7e3af32357f71747d46e5182fbc11cc0c65542564aec6d5ced2",
+  "notes": "1. Sửa triệt để bóng ma & sót dòng Highlight (chặn GL37 cho READER_PANEL_HIGHLIGHT, ép MODE_GL16 sạch, gạch chân 1-bit rõ nét khi kéo con nháy MODE_DU, kẹp cắt đa dòng & đặt popup thông minh)\n2. Tối ưu chọn Highlight kiểu DuoReader: bổ sung Tap-to-Extend (chạm từ kế tiếp để nới nhanh vùng chọn nhiều dòng/đoạn)\n3. Khóa vuốt xuống vào Cài đặt khi đang mở thiết lập Trình đọc hoặc đang Highlight (app_book_is_reading)\n4. Thanh ngang dock đáy hạ nhẹ và chừa khoảng hở 2 đầu (44px); tăng độ nét sắc sảo cho huy hiệu Home x1.5 bằng nội suy song tuyến + tăng tương phản cạnh\n5. Hoàn tất hồ sơ REA DuoReader v2.1.8 (Highlight/Notes, TTS Ping-Pong Follow-Along, Từ điển StarDict, Dịch thuật & Trợ lý AI)",
+  "size": 4754288
 }
