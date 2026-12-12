@@ -1,47 +1,47 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.13",
-  "debug_build": "zMuc OS v0.8.13",
+  "version": "0.8.14",
+  "debug_build": "zMuc OS v0.8.14",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. Cử chỉ Toàn cục: Vuốt cạnh phải màn hình sang trái để quay lại (Back) xuyên suốt zMuc OS\n2. Highlight & Ghi chú v2: Nhấn giữ chọn từng từ kèm 2 con nháy kéo đầu/cuối tùy chọn chính xác cụm từ/đoạn và mở popup Thao tác; chạm vào highlight cũ để chỉnh sửa nhanh\n3. Trình đọc & Trang sách: Tăng cỡ chữ giờ/% pin trên thanh trạng thái; tên truyện căn phải rõ nét, thanh mảnh; đưa thanh tiến trình mảnh kèm dot nhỏ lên trên, bên dưới 3 cột (Chương | Tr./ch | %); bổ sung Cài đặt - Trang sách tùy biến toàn diện chân trang\n4. Giao diện Toàn cục: Thêm đường ngăn mảnh trên dock; đưa Wi-Fi & Bluetooth lên góc phải status bar; đồng bộ độ nét icon thanh mảnh toàn hệ thống; làm mới icon khóa xoay; thêm nút Bluetooth, thanh kéo Âm lượng & nhấn giữ Wi-Fi/BT mở nhanh cài đặt trong Control Menu; tăng cỡ & độ đậm huy hiệu Home x1.5 (chữ Chào đè ~1/5)\n5. Sửa triệt để lỗi khởi động lại FW khi đang đọc sách (cách ly progressive layout Core 0 + mutex khi hit-test/highlight/xóa cache)",
+  "notes": "1. Sửa triệt để bóng ma & sót dòng Highlight (chặn GL37 cho READER_PANEL_HIGHLIGHT, ép MODE_GL16 sạch, gạch chân 1-bit rõ nét khi kéo con nháy MODE_DU, kẹp cắt đa dòng & đặt popup thông minh)\n2. Tối ưu chọn Highlight kiểu DuoReader: bổ sung Tap-to-Extend (chạm từ kế tiếp để nới nhanh vùng chọn nhiều dòng/đoạn)\n3. Khóa vuốt xuống vào Cài đặt khi đang mở thiết lập Trình đọc hoặc đang Highlight (app_book_is_reading)\n4. Thanh ngang dock đáy hạ nhẹ và chừa khoảng hở 2 đầu (44px); tăng độ nét sắc sảo cho huy hiệu Home x1.5 bằng nội suy song tuyến + tăng tương phản cạnh\n5. Hoàn tất hồ sơ REA DuoReader v2.1.8 (Highlight/Notes, TTS Ping-Pong Follow-Along, Từ điển StarDict, Dịch thuật & Trợ lý AI)",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.13/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.14/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 4753360,
-      "sha256": "c3ac2bcd246881a8c6e6d22d836d8a0fa49224cd2fa4ca7088eb27535bc25c12"
+      "size": 4754288,
+      "sha256": "8dc1edbe1da4f7e3af32357f71747d46e5182fbc11cc0c65542564aec6d5ced2"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.13/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.14/zMuc_metalio47_full.bin",
       "offset": "0x0",
-      "size": 4818896,
-      "sha256": "c694f62224b082ecbf080466f8db0f766d591c377a0fb383f1a8fe7f6f0eaf0d"
+      "size": 4819824,
+      "sha256": "d7db9a9c19cf7cb115dfa9464fc8dfe919453efb04c67922762462e91a095905"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.13/bootloader.bin",
+      "path": "/releases/v0.8.14/bootloader.bin",
       "offset": "0x2000",
       "size": 22448,
       "sha256": "f001e91c7c11823507a0e8049a33abbb7f2d966b4554099ef7b366dcdbb3532e"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.13/partitions.bin",
+      "path": "/releases/v0.8.14/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.13/ota_data_initial.bin",
+      "path": "/releases/v0.8.14/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
