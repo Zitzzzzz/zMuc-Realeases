@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.7",
+  "version": "0.8.8",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.7/zMuc_metalio47_firmware.bin",
-  "sha256": "ca4bcae2fb168e02b9c109d96163f675e393bf04e40c3e6176c88aebfbf29c13",
-  "notes": "1. zMuc OS v0.8.7 (Bảo Vệ Pin Toàn Diện & Chế Độ Siêu Tiết Kiệm Pin): Sửa triệt để các lỗi ngốn pin qua đêm (tắt reset đồng hồ Wi-Fi khi lật trang, giới hạn IDLE Wi-Fi WIFI_PS_MAX_MODEM, cho phép tắt nguồn đúng hẹn cả khi bật Nhấc máy / thiếu SD checkpoint, kéo dài light-sleep slice 300s-900s, tắt hẳn BH1098G BT audio khi khóa màn hình, hạ nhịp quét CPU nhàn rỗi 80-120ms & bật CPU DFS 40-320MHz)\n2. Chế độ Siêu tiết kiệm pin — Chỉ đọc sách (Cài đặt > Pin & Giấc ngủ + biểu tượng Pixelarticons thanh trạng thái): ngắt Wi-Fi, BLE, BT âm thanh, lật cổ tay, rung, đồng bộ nền để đi sâu đọc sách\n3. Trình Quản Lý Pin Mực Lua (pin-muc, mã 100029, cài sẵn offline) & BQ27220 Telemetry: hiển thị sức khỏe SOH %, dòng sạc/xả mA, chu kỳ sạc, thời gian sạc đầy, hao pin qua đêm %/h & ước tính thời lượng đọc/chờ\n4. Khắc phục lỗi Không Gian Mực v2 chưa hiển thị bìa sách thật ZIC1 khi xem feed / chi tiết / đăng bài từ Trình đọc",
-  "size": 4659200
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.8/zMuc_metalio47_firmware.bin",
+  "sha256": "89a8c6300473785365fd121bd46cab7b7c5a963db18acf210db595d3b24ee463",
+  "notes": "1. zMuc OS v0.8.8 (Sửa triệt để chảy mực/bóng ma mép trái màn hình): giữ xung CPU tối đa (PM lock) suốt lúc bật cao áp và mỗi lượt quét EPD, chấm dứt underrun dòng do DFS 40 MHz làm mép trái giữ ảnh cũ\n2. Thanh trạng thái phong cách iOS 27: biểu tượng Wi-Fi động 3 vạch theo cường độ sóng và tự ẩn khi không kết nối; pin dạng viên nang có số % bên trong, đảo màu theo mức pin, tia sét khi sạc",
+  "size": 4660144
 }
