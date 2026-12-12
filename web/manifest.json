@@ -1,47 +1,47 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.8",
-  "debug_build": "zMuc OS v0.8.8",
+  "version": "0.8.9",
+  "debug_build": "zMuc OS v0.8.9",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. zMuc OS v0.8.8 (Sửa triệt để chảy mực/bóng ma mép trái màn hình): giữ xung CPU tối đa (PM lock) suốt lúc bật cao áp và mỗi lượt quét EPD, chấm dứt underrun dòng do DFS 40 MHz làm mép trái giữ ảnh cũ\n2. Thanh trạng thái phong cách iOS 27: biểu tượng Wi-Fi động 3 vạch theo cường độ sóng và tự ẩn khi không kết nối; pin dạng viên nang có số % bên trong, đảo màu theo mức pin, tia sét khi sạc",
+  "notes": "1. zMuc OS v0.8.9: Biểu tượng pin dạng vòng tròn kiểu iPhone Duo — vòng báo mức pin, bên trong hiện sóng Wi-Fi khi đã kết nối hoặc số % pin khi ngoại tuyến\n2. Cử chỉ toàn cục cho mọi giao diện: vuốt từ cạnh trái mở ngăn kéo nhanh, vuốt lên vào Kệ, vuốt xuống vào Thiết lập (trang có cuộn/bàn phím và trình đọc giữ cử chỉ riêng)\n3. Chữ phụ và nét trang trí đậm thêm ~3 bậc xám, rõ hơn trên màn E-Ink\n4. Sửa nút đang chọn bị trắng trơn khi làm mới nhanh; bỏ hiệu ứng 4 góc chữ L trên nút\n5. Sửa Chợ không kết nối được máy chủ: chờ Wi-Fi khởi động đủ lâu, không thử lặp từng mirror khi chưa có mạng và hiện lỗi cụ thể",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.8/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.9/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 4660144,
-      "sha256": "89a8c6300473785365fd121bd46cab7b7c5a963db18acf210db595d3b24ee463"
+      "size": 4660416,
+      "sha256": "e3567fc60150847ff9516ccb831835b3d356dd5bd0a5e28b3964b85870646d9d"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.8/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.9/zMuc_metalio47_full.bin",
       "offset": "0x0",
-      "size": 4725680,
-      "sha256": "a29ac0adfe2e6a90c3b2f69f3c51ec84de101807244168feff31347c48aa8fef"
+      "size": 4725952,
+      "sha256": "73ee4913853eeabc5f3548a3076d287c1cc9110b273f00c6b730e0dd12e48d4d"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.8/bootloader.bin",
+      "path": "/releases/v0.8.9/bootloader.bin",
       "offset": "0x2000",
       "size": 22448,
       "sha256": "f001e91c7c11823507a0e8049a33abbb7f2d966b4554099ef7b366dcdbb3532e"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.8/partitions.bin",
+      "path": "/releases/v0.8.9/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.8/ota_data_initial.bin",
+      "path": "/releases/v0.8.9/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
