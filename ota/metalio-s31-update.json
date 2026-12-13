@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.19",
+  "version": "0.8.20",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.19/zMuc_metalio47_firmware.bin",
-  "sha256": "fff95e71ca2172f7be949277862affb6bce4436c9df0353af5618d778266ef6d",
-  "notes": "1. Sửa dứt điểm lỗi giọng đọc 1KB trên Chợ Mực: thay bằng 4 gói .vtts thật (~2.5 MB/giọng) đã kiểm định bằng lõi C99 zMuc OS (Nữ song ngữ, Nữ Bắc, Nam trầm ấm, Anh bản ngữ)\n2. Vá zforge_store_mgr nạp nóng voice.json ngay khi cài từ Chợ Mực, trích xuất lex_en.bin, sửa giải nén DEFLATE 32 KiB PSRAM ring buffer & siết kiểm tra >= 64 KB trên máy thật\n3. Sửa lỗi TTS thỉnh thoảng rè như radio: tách riêng sonic_out_buf chống xung đột hai nhân Core 0/Core 1 trên out_buf, đồng bộ/xả Sonic từ luồng sinh mẫu, dùng neural vtts_set_expressiveness & tăng đệm DMA 8 descriptor\n4. Vá chớp đen cục bộ khi đánh dấu đoạn đọc TTS: đổi sang nền chấm điểm 1-bit MODE_DU ưu tiên tốc độ & không nháy xám",
-  "size": 5010768
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.20/zMuc_metalio47_firmware.bin",
+  "sha256": "b805f5b4a300421f750d1475254d9f2d8eb423d0f632323c38b91a6daa4bbdf8",
+  "notes": "1. Sửa phát VTTS thuần neural: bỏ ép tốc độ/cao độ giả lập trên model .vtts thật; xóa thương hiệu VieNeu trên UI/Chợ Mực/Studio, đổi 36 giọng Việt sang tên mới & nâng nhạc nền tối đa 70% cùng Phong cách đọc có ngữ điệu thật\n2. Sửa tải giọng Chợ Mực & gói offline bị Pause->Stop/thiếu giọng nam (cài sẵn nữ + nam thật vtts-vi-nam1 2.5MB, nạp arena trước lex_en.bin, mở lại Chọn giọng inline trong Cài đặt TTS)\n3. Tái thiết kế cụm Play TTS (Hallmark đối xứng + đồng bộ zTudio 4 tầng): [-] [Play/Stop + tốc độ] [+] / [Tắt màn] [Chọn giọng] [Cài đặt]; bỏ tab neo cạnh trái, nhấn icon tai nghe thanh trạng thái về ngay trang đọc, ngăn kéo trái toàn cục thêm nút Đọc tiếp\n4. Sửa phím cứng âm lượng (+ / -), lưu âm lượng xuyên suốt (bỏ reset 75%) và sửa Stop->Play phát đúng vị trí trang đang hiển thị",
+  "size": 5011728
 }
