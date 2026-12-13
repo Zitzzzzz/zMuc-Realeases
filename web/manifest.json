@@ -1,47 +1,47 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.19",
-  "debug_build": "zMuc OS v0.8.19",
+  "version": "0.8.20",
+  "debug_build": "zMuc OS v0.8.20",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. Sửa dứt điểm lỗi giọng đọc 1KB trên Chợ Mực: thay bằng 4 gói .vtts thật (~2.5 MB/giọng) đã kiểm định bằng lõi C99 zMuc OS (Nữ song ngữ, Nữ Bắc, Nam trầm ấm, Anh bản ngữ)\n2. Vá zforge_store_mgr nạp nóng voice.json ngay khi cài từ Chợ Mực, trích xuất lex_en.bin, sửa giải nén DEFLATE 32 KiB PSRAM ring buffer & siết kiểm tra >= 64 KB trên máy thật\n3. Sửa lỗi TTS thỉnh thoảng rè như radio: tách riêng sonic_out_buf chống xung đột hai nhân Core 0/Core 1 trên out_buf, đồng bộ/xả Sonic từ luồng sinh mẫu, dùng neural vtts_set_expressiveness & tăng đệm DMA 8 descriptor\n4. Vá chớp đen cục bộ khi đánh dấu đoạn đọc TTS: đổi sang nền chấm điểm 1-bit MODE_DU ưu tiên tốc độ & không nháy xám",
+  "notes": "1. Sửa phát VTTS thuần neural: bỏ ép tốc độ/cao độ giả lập trên model .vtts thật; xóa thương hiệu VieNeu trên UI/Chợ Mực/Studio, đổi 36 giọng Việt sang tên mới & nâng nhạc nền tối đa 70% cùng Phong cách đọc có ngữ điệu thật\n2. Sửa tải giọng Chợ Mực & gói offline bị Pause->Stop/thiếu giọng nam (cài sẵn nữ + nam thật vtts-vi-nam1 2.5MB, nạp arena trước lex_en.bin, mở lại Chọn giọng inline trong Cài đặt TTS)\n3. Tái thiết kế cụm Play TTS (Hallmark đối xứng + đồng bộ zTudio 4 tầng): [-] [Play/Stop + tốc độ] [+] / [Tắt màn] [Chọn giọng] [Cài đặt]; bỏ tab neo cạnh trái, nhấn icon tai nghe thanh trạng thái về ngay trang đọc, ngăn kéo trái toàn cục thêm nút Đọc tiếp\n4. Sửa phím cứng âm lượng (+ / -), lưu âm lượng xuyên suốt (bỏ reset 75%) và sửa Stop->Play phát đúng vị trí trang đang hiển thị",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.19/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.20/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 5010768,
-      "sha256": "fff95e71ca2172f7be949277862affb6bce4436c9df0353af5618d778266ef6d"
+      "size": 5011728,
+      "sha256": "b805f5b4a300421f750d1475254d9f2d8eb423d0f632323c38b91a6daa4bbdf8"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.19/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.20/zMuc_metalio47_full.bin",
       "offset": "0x0",
-      "size": 5076304,
-      "sha256": "75953eb9c344684372290c0adb22d619b95b16a9f1cf2de08da391edffcfcbfd"
+      "size": 5077264,
+      "sha256": "a115a402f3c381e974b6bca80d33cd816485e64b88342851850c9399a6912cf0"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.19/bootloader.bin",
+      "path": "/releases/v0.8.20/bootloader.bin",
       "offset": "0x2000",
       "size": 22448,
       "sha256": "f001e91c7c11823507a0e8049a33abbb7f2d966b4554099ef7b366dcdbb3532e"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.19/partitions.bin",
+      "path": "/releases/v0.8.20/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.19/ota_data_initial.bin",
+      "path": "/releases/v0.8.20/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
