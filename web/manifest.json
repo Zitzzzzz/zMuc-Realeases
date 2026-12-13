@@ -1,47 +1,47 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.15",
-  "debug_build": "zMuc OS v0.8.15",
+  "version": "0.8.16",
+  "debug_build": "zMuc OS v0.8.16",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. TTS Trình đọc toàn diện kiểu DuoReader: đổi vị trí Nghe <-> Sáng trên Reader Toolbar, Floating Bottom Dock media control (Play/Pause, -/+ tốc độ, Drop-list giọng VieNeu, Cài đặt TTS với nút Nghe thử giọng đọc và bật/tắt từng tính năng, Follow-Along gạch chân/highlight liên tục, tự ẩn 5s & chạm giữa màn hình hiện lại)\n2. Tắt màn hình vẫn nghe (0-mA EPD Standby + tiếp tục phát Audio) và Nghe nền xuyên trang khi Back ra ngoài trình đọc\n3. Tích hợp 36 giọng đọc VieNeu TTS trên Tạp Hóa Mực (category voices, 200001..200036, ZIP chứa voice.json + .vtts)\n4. Trợ lý AI toàn cục dạng Bong bóng nổi & Shortcut cạnh trái màn hình: gọi từ mọi màn hình, hỗ trợ 7 nguồn AI BYOK (Gemini, Groq, OpenAI, Claude, DeepSeek, OpenRouter, Custom/Ollama), tự lấy ngữ cảnh trang/đoạn highlight",
+  "notes": "1. Sửa triệt để treo/khởi động lại khi bấm Dừng đọc (PSRAM-stack nvs_commit + race audio_out_task) & đổi Play/Pause thành Play/Stop ('Nghe sách'/'Dừng đọc') tắt hẳn âm thanh/BT tránh hao pin\n2. TTS Follow-Along khớp 0ms qua bộ đếm mẫu PCM thực phát & cập nhật cục bộ MODE_DU/GL16 không chớp màn 2s/lần; thiết kế tối giản Hallmark TTS Dock + biến động Lua on_tts_dock 2 chiều zTudio\n3. Sửa phím cứng AI gọi thẳng Popup Trợ lý AI toàn cục + 3 công tắc AI trong Cài đặt > Nghe sách & AI + tùy biến Lua on_ai_edge_tab/on_ai_popup trên zTudio\n4. Vá triệt để bóng ma/sọc trắng khi kéo Highlight (MODE_DU đè GL16) & căn popup tránh đè con nháy trên đoạn dài; tối ưu pin TTS liên tục & AI (-24.9%..-60.0%, -94.7% dòng chờ sau Stop)",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.15/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.16/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 4794576,
-      "sha256": "ad5f640b6956bf8c5b9780fa1e059fec278d8671cba56d77b58daf0b69978da2"
+      "size": 4819120,
+      "sha256": "727113e5e4e0ff7c013f97797c02028a6f4388009defbf7bdd1cc1f62b535e57"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.15/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.16/zMuc_metalio47_full.bin",
       "offset": "0x0",
-      "size": 4860112,
-      "sha256": "85a368c1e87b0bf8f1101c87c10a4573703082aafc30a2848eed024b08fab995"
+      "size": 4884656,
+      "sha256": "119c7dd50f786a4a9522c9a2930ddba74ae22b3c6d55b01aee2042ea66e00816"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.15/bootloader.bin",
+      "path": "/releases/v0.8.16/bootloader.bin",
       "offset": "0x2000",
       "size": 22448,
       "sha256": "f001e91c7c11823507a0e8049a33abbb7f2d966b4554099ef7b366dcdbb3532e"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.15/partitions.bin",
+      "path": "/releases/v0.8.16/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.15/ota_data_initial.bin",
+      "path": "/releases/v0.8.16/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
