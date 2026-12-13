@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.16",
+  "version": "0.8.17",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.16/zMuc_metalio47_firmware.bin",
-  "sha256": "727113e5e4e0ff7c013f97797c02028a6f4388009defbf7bdd1cc1f62b535e57",
-  "notes": "1. Sửa triệt để treo/khởi động lại khi bấm Dừng đọc (PSRAM-stack nvs_commit + race audio_out_task) & đổi Play/Pause thành Play/Stop ('Nghe sách'/'Dừng đọc') tắt hẳn âm thanh/BT tránh hao pin\n2. TTS Follow-Along khớp 0ms qua bộ đếm mẫu PCM thực phát & cập nhật cục bộ MODE_DU/GL16 không chớp màn 2s/lần; thiết kế tối giản Hallmark TTS Dock + biến động Lua on_tts_dock 2 chiều zTudio\n3. Sửa phím cứng AI gọi thẳng Popup Trợ lý AI toàn cục + 3 công tắc AI trong Cài đặt > Nghe sách & AI + tùy biến Lua on_ai_edge_tab/on_ai_popup trên zTudio\n4. Vá triệt để bóng ma/sọc trắng khi kéo Highlight (MODE_DU đè GL16) & căn popup tránh đè con nháy trên đoạn dài; tối ưu pin TTS liên tục & AI (-24.9%..-60.0%, -94.7% dòng chờ sau Stop)",
-  "size": 4819120
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.17/zMuc_metalio47_firmware.bin",
+  "sha256": "a7b7c60375e48b879eee2d9456ad3e982ce4a12abd61789f808c8ee88ac564d5",
+  "notes": "1. TTS Follow-Along xuyên trang nhảy trang trước theo vị trí phát thực (cursor_off), vá chớp màn chế độ highlight (MODE_GL16 cục bộ) & xóa dứt điểm gạch chân cũ\n2. Sửa lỗi 36 giọng VieNeu 1 KB tải từ Chợ Mực (schema v2 & đọc được cả stub lẫn pack đầy đủ), thêm Giọng truyền cảm, 5 phong cách đọc, Cao độ (Pitch) & Thời gian nghỉ câu/đoạn tối ưu\n3. Tích hợp 12 bản nhạc nền BGM Z-Truyen (CC-BY-4.0) trên Chợ Mực + bộ trộn MP3 stack PSRAM giảm âm tự động & nút thiết lập TTS trong Cài đặt sách\n4. Bổ sung tai cạnh trái quay lại trang truyện đang nghe tức thì (Lua-first on_tts_edge_tab & đồng bộ 4 tầng zTudio), nhận API Key AI qua QR web (/ai-key) + Z-Truyen LAN (/api/ai-config), và Xiaozhi MCP Phase 1 (8 BYOK 4x2)",
+  "size": 4870976
 }
