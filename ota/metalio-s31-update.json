@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.15",
+  "version": "0.8.16",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.15/zMuc_metalio47_firmware.bin",
-  "sha256": "ad5f640b6956bf8c5b9780fa1e059fec278d8671cba56d77b58daf0b69978da2",
-  "notes": "1. TTS Trình đọc toàn diện kiểu DuoReader: đổi vị trí Nghe <-> Sáng trên Reader Toolbar, Floating Bottom Dock media control (Play/Pause, -/+ tốc độ, Drop-list giọng VieNeu, Cài đặt TTS với nút Nghe thử giọng đọc và bật/tắt từng tính năng, Follow-Along gạch chân/highlight liên tục, tự ẩn 5s & chạm giữa màn hình hiện lại)\n2. Tắt màn hình vẫn nghe (0-mA EPD Standby + tiếp tục phát Audio) và Nghe nền xuyên trang khi Back ra ngoài trình đọc\n3. Tích hợp 36 giọng đọc VieNeu TTS trên Tạp Hóa Mực (category voices, 200001..200036, ZIP chứa voice.json + .vtts)\n4. Trợ lý AI toàn cục dạng Bong bóng nổi & Shortcut cạnh trái màn hình: gọi từ mọi màn hình, hỗ trợ 7 nguồn AI BYOK (Gemini, Groq, OpenAI, Claude, DeepSeek, OpenRouter, Custom/Ollama), tự lấy ngữ cảnh trang/đoạn highlight",
-  "size": 4794576
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.16/zMuc_metalio47_firmware.bin",
+  "sha256": "727113e5e4e0ff7c013f97797c02028a6f4388009defbf7bdd1cc1f62b535e57",
+  "notes": "1. Sửa triệt để treo/khởi động lại khi bấm Dừng đọc (PSRAM-stack nvs_commit + race audio_out_task) & đổi Play/Pause thành Play/Stop ('Nghe sách'/'Dừng đọc') tắt hẳn âm thanh/BT tránh hao pin\n2. TTS Follow-Along khớp 0ms qua bộ đếm mẫu PCM thực phát & cập nhật cục bộ MODE_DU/GL16 không chớp màn 2s/lần; thiết kế tối giản Hallmark TTS Dock + biến động Lua on_tts_dock 2 chiều zTudio\n3. Sửa phím cứng AI gọi thẳng Popup Trợ lý AI toàn cục + 3 công tắc AI trong Cài đặt > Nghe sách & AI + tùy biến Lua on_ai_edge_tab/on_ai_popup trên zTudio\n4. Vá triệt để bóng ma/sọc trắng khi kéo Highlight (MODE_DU đè GL16) & căn popup tránh đè con nháy trên đoạn dài; tối ưu pin TTS liên tục & AI (-24.9%..-60.0%, -94.7% dòng chờ sau Stop)",
+  "size": 4819120
 }
