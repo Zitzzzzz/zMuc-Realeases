@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.17",
+  "version": "0.8.18",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.17/zMuc_metalio47_firmware.bin",
-  "sha256": "a7b7c60375e48b879eee2d9456ad3e982ce4a12abd61789f808c8ee88ac564d5",
-  "notes": "1. TTS Follow-Along xuyên trang nhảy trang trước theo vị trí phát thực (cursor_off), vá chớp màn chế độ highlight (MODE_GL16 cục bộ) & xóa dứt điểm gạch chân cũ\n2. Sửa lỗi 36 giọng VieNeu 1 KB tải từ Chợ Mực (schema v2 & đọc được cả stub lẫn pack đầy đủ), thêm Giọng truyền cảm, 5 phong cách đọc, Cao độ (Pitch) & Thời gian nghỉ câu/đoạn tối ưu\n3. Tích hợp 12 bản nhạc nền BGM Z-Truyen (CC-BY-4.0) trên Chợ Mực + bộ trộn MP3 stack PSRAM giảm âm tự động & nút thiết lập TTS trong Cài đặt sách\n4. Bổ sung tai cạnh trái quay lại trang truyện đang nghe tức thì (Lua-first on_tts_edge_tab & đồng bộ 4 tầng zTudio), nhận API Key AI qua QR web (/ai-key) + Z-Truyen LAN (/api/ai-config), và Xiaozhi MCP Phase 1 (8 BYOK 4x2)",
-  "size": 4870976
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.18/zMuc_metalio47_firmware.bin",
+  "sha256": "0b4bee75ad7b026bcb5a360551cd63f4bcce6e416d417d4ea15934ecd571ee89",
+  "notes": "1. Sửa dứt điểm lỗi giọng đọc 1KB trên Chợ Mực: thay bằng 4 gói .vtts thật (~2.5 MB/giọng) đã kiểm định bằng lõi C99 zMuc OS (Nữ song ngữ, Nữ Bắc, Nam trầm ấm, Anh bản ngữ)\n2. Vá zforge_store_mgr nạp nóng voice.json ngay khi cài từ Chợ Mực, trích xuất lex_en.bin, sửa giải nén DEFLATE 32 KiB PSRAM ring buffer & siết kiểm tra >= 64 KB trên máy thật\n3. Sửa lỗi TTS thỉnh thoảng rè như radio: tách riêng sonic_out_buf chống xung đột hai nhân Core 0/Core 1 trên out_buf, đồng bộ/xả Sonic từ luồng sinh mẫu, dùng neural vtts_set_expressiveness & tăng đệm DMA 8 descriptor\n4. Vá chớp đen cục bộ khi đánh dấu đoạn đọc TTS: đổi sang nền chấm điểm 1-bit MODE_DU ưu tiên tốc độ & không nháy xám",
+  "size": 4872208
 }
