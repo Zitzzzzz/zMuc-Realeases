@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.22",
+  "version": "0.8.24",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.22/zMuc_metalio47_firmware.bin",
-  "sha256": "2b99d85f4c639dd7ca003cb9f91eab80a738e7ac28dc7793cf94eff6f80f249c",
-  "notes": "1. Sửa treo app khi chỉnh Độ đậm chữ & giữ mảnh chữ vẫn sắc nét, đậm mực; tối ưu 4 thẻ Chuẩn | Mực Đậm | Giấy Sắc | Đêm (mặc định Chuẩn: Mịn Mềm, Siêu Mịn 16x, Độ nét mực 130%, Cỡ chữ 50% = 65 px)\n2. Chế độ Đêm không ghost & không chớp sáng->đen (GL28-DeepNight + 32p Deep-Black Lock 0 xung trắng) và chặn rò rỉ chảy mực (xung đen tỷ lệ, giữ pha >=3H/4H, Auto-VCOM <= base+160mV & <= 1900mV)\n3. Drop Cap đầu chương tự khớp từ chân dòng 2 lên đỉnh dòng 1 + khung Viền trang giấy biên tập bật/tắt, đồng bộ 2 chiều 4 tầng zMuc <-> zTudio; vá trắng chữ Đường dẫn dòng + xem trước trực tiếp + kẻ hết bề ngang trang\n4. Tối ưu chuyển về Bàn (Home) và Thiết lập giảm từ 3-4 lần chớp xuống 1 nhịp chuyển mượt 22p; giữ nguyên chuẩn bảo vệ pin (< 2% qua đêm, RAILS_IDLE_TIMEOUT = 0)",
-  "size": 5016112
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.24/zMuc_metalio47_firmware.bin",
+  "sha256": "63b7ee85d5ee39efff411ae0714264d042e94ec10ae4e812692faf6f6a6acb77",
+  "notes": "1. Đại tu giao diện Trình đọc 'Tĩnh Mực': thanh trạng thái trên bỏ tên truyện/tác giả (hiển thị Wi-Fi, Bluetooth, tai nghe, đèn); Topbar tối giản (Back | Tên truyện | Bookmark, KOSync, Ghi Mực) và Botbar 2 dòng (Mục lục + Kệ sách | Tiện ích | Play/Stop | Chế độ mực | Cài đặt)\n2. Toàn bộ Thiết lập mở popup dưới lên 2/3 màn hình + droplist thông minh: Mục lục (tìm kiếm/sort/thống kê, giữa trang kèm dấu chấm ở cuối, -10/< / >/+10), Kệ sách 1 bìa/hàng, Tiện ích lọc Chợ Mực, Play đọc từ đoạn đầu trang, Cài đặt Trang | Chữ (mặc định) | Đọc (Thụt lề song hành Trái/Đều/Giữa, Đậm 16 thang xám chỉ tác động chữ sách, Sắc nét chữ 'Mảnh đen' nét căng, Khung sách chỉ bao vùng chữ)\n3. Đồng bộ 4 tầng zMuc <-> zTudio (reader_sheet.*, on_reader_toolbar, on_reader_sheet, y1=1110) và giữ nguyên chuẩn bảo vệ pin (< 2% qua đêm) & stack RISC-V < 4 KB",
+  "size": 5083184
 }
