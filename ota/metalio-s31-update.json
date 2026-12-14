@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.20",
+  "version": "0.8.21",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.20/zMuc_metalio47_firmware.bin",
-  "sha256": "b805f5b4a300421f750d1475254d9f2d8eb423d0f632323c38b91a6daa4bbdf8",
-  "notes": "1. Sửa phát VTTS thuần neural: bỏ ép tốc độ/cao độ giả lập trên model .vtts thật; xóa thương hiệu VieNeu trên UI/Chợ Mực/Studio, đổi 36 giọng Việt sang tên mới & nâng nhạc nền tối đa 70% cùng Phong cách đọc có ngữ điệu thật\n2. Sửa tải giọng Chợ Mực & gói offline bị Pause->Stop/thiếu giọng nam (cài sẵn nữ + nam thật vtts-vi-nam1 2.5MB, nạp arena trước lex_en.bin, mở lại Chọn giọng inline trong Cài đặt TTS)\n3. Tái thiết kế cụm Play TTS (Hallmark đối xứng + đồng bộ zTudio 4 tầng): [-] [Play/Stop + tốc độ] [+] / [Tắt màn] [Chọn giọng] [Cài đặt]; bỏ tab neo cạnh trái, nhấn icon tai nghe thanh trạng thái về ngay trang đọc, ngăn kéo trái toàn cục thêm nút Đọc tiếp\n4. Sửa phím cứng âm lượng (+ / -), lưu âm lượng xuyên suốt (bỏ reset 75%) và sửa Stop->Play phát đúng vị trí trang đang hiển thị",
-  "size": 5011728
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.21/zMuc_metalio47_firmware.bin",
+  "sha256": "fbaca39cf81eaa386044b0d0176e86667e8ff19b089af8ee7a5c438a8e5d85fd",
+  "notes": "1. Nâng tầm độ nét chữ Việt với Literata tối ưu 4.7\" (opsz=9.5, wght=455, biên dịch kern Format 0, 7500 cặp kerning, tiết kiệm ~16.6 KB Flash) + gói font thẻ nhớ (Literata/ChareInk/Bitter/OpenSans-zMuc) + khóa lưới FT_LOAD_TARGET_NORMAL + bộ lọc sống nét 4 lân cận Mảnh Đen (Ink-Ridge) và tự bù đậm khi bật đèn nền\n2. Lật trang tức thì vẫn mịn & không nháy nền: GL20-Crisp4G (~240 ms, 18B/18W full, 4 mức xám sạch) làm mặc định, DU14 Hinted-Mono (~168 ms, không rỗ) và GL26-FullInk (~312 ms, 16 mức xám) cho trang ảnh\n3. Nâng tầm tương phản & Dark Mode đen sâu chuẩn Kobo: sửa lỗi nền xám bg=1 -> bg=0/fg=15, GL24-DeepNight (22B Black Overdrive) + GC48+6B Deep-Black Lock, Auto-VCOM động runtime (<= -1950 mV, không ghi OTP) và đường cong đèn nền Gamma 2.2 triệt sương mù PMMA\n4. Giữ nguyên chuẩn bảo vệ pin (< 2% qua đêm, RAILS_IDLE_TIMEOUT = 0) & đồng bộ 4 tầng zMuc <-> zTudio (sharpness_mode, ink_depth, turn_mode)",
+  "size": 5002944
 }
