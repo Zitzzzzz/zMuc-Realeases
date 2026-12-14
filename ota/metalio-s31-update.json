@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.21",
+  "version": "0.8.22",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.21/zMuc_metalio47_firmware.bin",
-  "sha256": "fbaca39cf81eaa386044b0d0176e86667e8ff19b089af8ee7a5c438a8e5d85fd",
-  "notes": "1. Nâng tầm độ nét chữ Việt với Literata tối ưu 4.7\" (opsz=9.5, wght=455, biên dịch kern Format 0, 7500 cặp kerning, tiết kiệm ~16.6 KB Flash) + gói font thẻ nhớ (Literata/ChareInk/Bitter/OpenSans-zMuc) + khóa lưới FT_LOAD_TARGET_NORMAL + bộ lọc sống nét 4 lân cận Mảnh Đen (Ink-Ridge) và tự bù đậm khi bật đèn nền\n2. Lật trang tức thì vẫn mịn & không nháy nền: GL20-Crisp4G (~240 ms, 18B/18W full, 4 mức xám sạch) làm mặc định, DU14 Hinted-Mono (~168 ms, không rỗ) và GL26-FullInk (~312 ms, 16 mức xám) cho trang ảnh\n3. Nâng tầm tương phản & Dark Mode đen sâu chuẩn Kobo: sửa lỗi nền xám bg=1 -> bg=0/fg=15, GL24-DeepNight (22B Black Overdrive) + GC48+6B Deep-Black Lock, Auto-VCOM động runtime (<= -1950 mV, không ghi OTP) và đường cong đèn nền Gamma 2.2 triệt sương mù PMMA\n4. Giữ nguyên chuẩn bảo vệ pin (< 2% qua đêm, RAILS_IDLE_TIMEOUT = 0) & đồng bộ 4 tầng zMuc <-> zTudio (sharpness_mode, ink_depth, turn_mode)",
-  "size": 5002944
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.22/zMuc_metalio47_firmware.bin",
+  "sha256": "2b99d85f4c639dd7ca003cb9f91eab80a738e7ac28dc7793cf94eff6f80f249c",
+  "notes": "1. Sửa treo app khi chỉnh Độ đậm chữ & giữ mảnh chữ vẫn sắc nét, đậm mực; tối ưu 4 thẻ Chuẩn | Mực Đậm | Giấy Sắc | Đêm (mặc định Chuẩn: Mịn Mềm, Siêu Mịn 16x, Độ nét mực 130%, Cỡ chữ 50% = 65 px)\n2. Chế độ Đêm không ghost & không chớp sáng->đen (GL28-DeepNight + 32p Deep-Black Lock 0 xung trắng) và chặn rò rỉ chảy mực (xung đen tỷ lệ, giữ pha >=3H/4H, Auto-VCOM <= base+160mV & <= 1900mV)\n3. Drop Cap đầu chương tự khớp từ chân dòng 2 lên đỉnh dòng 1 + khung Viền trang giấy biên tập bật/tắt, đồng bộ 2 chiều 4 tầng zMuc <-> zTudio; vá trắng chữ Đường dẫn dòng + xem trước trực tiếp + kẻ hết bề ngang trang\n4. Tối ưu chuyển về Bàn (Home) và Thiết lập giảm từ 3-4 lần chớp xuống 1 nhịp chuyển mượt 22p; giữ nguyên chuẩn bảo vệ pin (< 2% qua đêm, RAILS_IDLE_TIMEOUT = 0)",
+  "size": 5016112
 }
