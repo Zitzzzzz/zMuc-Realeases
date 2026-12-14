@@ -1,47 +1,47 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.21",
-  "debug_build": "zMuc OS v0.8.21",
+  "version": "0.8.22",
+  "debug_build": "zMuc OS v0.8.22",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. Nâng tầm độ nét chữ Việt với Literata tối ưu 4.7\" (opsz=9.5, wght=455, biên dịch kern Format 0, 7500 cặp kerning, tiết kiệm ~16.6 KB Flash) + gói font thẻ nhớ (Literata/ChareInk/Bitter/OpenSans-zMuc) + khóa lưới FT_LOAD_TARGET_NORMAL + bộ lọc sống nét 4 lân cận Mảnh Đen (Ink-Ridge) và tự bù đậm khi bật đèn nền\n2. Lật trang tức thì vẫn mịn & không nháy nền: GL20-Crisp4G (~240 ms, 18B/18W full, 4 mức xám sạch) làm mặc định, DU14 Hinted-Mono (~168 ms, không rỗ) và GL26-FullInk (~312 ms, 16 mức xám) cho trang ảnh\n3. Nâng tầm tương phản & Dark Mode đen sâu chuẩn Kobo: sửa lỗi nền xám bg=1 -> bg=0/fg=15, GL24-DeepNight (22B Black Overdrive) + GC48+6B Deep-Black Lock, Auto-VCOM động runtime (<= -1950 mV, không ghi OTP) và đường cong đèn nền Gamma 2.2 triệt sương mù PMMA\n4. Giữ nguyên chuẩn bảo vệ pin (< 2% qua đêm, RAILS_IDLE_TIMEOUT = 0) & đồng bộ 4 tầng zMuc <-> zTudio (sharpness_mode, ink_depth, turn_mode)",
+  "notes": "1. Sửa treo app khi chỉnh Độ đậm chữ & giữ mảnh chữ vẫn sắc nét, đậm mực; tối ưu 4 thẻ Chuẩn | Mực Đậm | Giấy Sắc | Đêm (mặc định Chuẩn: Mịn Mềm, Siêu Mịn 16x, Độ nét mực 130%, Cỡ chữ 50% = 65 px)\n2. Chế độ Đêm không ghost & không chớp sáng->đen (GL28-DeepNight + 32p Deep-Black Lock 0 xung trắng) và chặn rò rỉ chảy mực (xung đen tỷ lệ, giữ pha >=3H/4H, Auto-VCOM <= base+160mV & <= 1900mV)\n3. Drop Cap đầu chương tự khớp từ chân dòng 2 lên đỉnh dòng 1 + khung Viền trang giấy biên tập bật/tắt, đồng bộ 2 chiều 4 tầng zMuc <-> zTudio; vá trắng chữ Đường dẫn dòng + xem trước trực tiếp + kẻ hết bề ngang trang\n4. Tối ưu chuyển về Bàn (Home) và Thiết lập giảm từ 3-4 lần chớp xuống 1 nhịp chuyển mượt 22p; giữ nguyên chuẩn bảo vệ pin (< 2% qua đêm, RAILS_IDLE_TIMEOUT = 0)",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.21/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.22/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 5002944,
-      "sha256": "fbaca39cf81eaa386044b0d0176e86667e8ff19b089af8ee7a5c438a8e5d85fd"
+      "size": 5016112,
+      "sha256": "2b99d85f4c639dd7ca003cb9f91eab80a738e7ac28dc7793cf94eff6f80f249c"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.21/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.22/zMuc_metalio47_full.bin",
       "offset": "0x0",
-      "size": 5068480,
-      "sha256": "647c4d2d660b604ff6eb834adfb7017320f19bfcac53440e4dee9fd24b55572c"
+      "size": 5081648,
+      "sha256": "8d36dd6c1bd222349ffac989fa41a5edd803f32661a5be4561653b0cd2418473"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.21/bootloader.bin",
+      "path": "/releases/v0.8.22/bootloader.bin",
       "offset": "0x2000",
       "size": 22448,
       "sha256": "f001e91c7c11823507a0e8049a33abbb7f2d966b4554099ef7b366dcdbb3532e"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.21/partitions.bin",
+      "path": "/releases/v0.8.22/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.21/ota_data_initial.bin",
+      "path": "/releases/v0.8.22/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
