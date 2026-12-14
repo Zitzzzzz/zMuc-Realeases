@@ -1,47 +1,47 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.22",
-  "debug_build": "zMuc OS v0.8.22",
+  "version": "0.8.24",
+  "debug_build": "zMuc OS v0.8.24",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. Sửa treo app khi chỉnh Độ đậm chữ & giữ mảnh chữ vẫn sắc nét, đậm mực; tối ưu 4 thẻ Chuẩn | Mực Đậm | Giấy Sắc | Đêm (mặc định Chuẩn: Mịn Mềm, Siêu Mịn 16x, Độ nét mực 130%, Cỡ chữ 50% = 65 px)\n2. Chế độ Đêm không ghost & không chớp sáng->đen (GL28-DeepNight + 32p Deep-Black Lock 0 xung trắng) và chặn rò rỉ chảy mực (xung đen tỷ lệ, giữ pha >=3H/4H, Auto-VCOM <= base+160mV & <= 1900mV)\n3. Drop Cap đầu chương tự khớp từ chân dòng 2 lên đỉnh dòng 1 + khung Viền trang giấy biên tập bật/tắt, đồng bộ 2 chiều 4 tầng zMuc <-> zTudio; vá trắng chữ Đường dẫn dòng + xem trước trực tiếp + kẻ hết bề ngang trang\n4. Tối ưu chuyển về Bàn (Home) và Thiết lập giảm từ 3-4 lần chớp xuống 1 nhịp chuyển mượt 22p; giữ nguyên chuẩn bảo vệ pin (< 2% qua đêm, RAILS_IDLE_TIMEOUT = 0)",
+  "notes": "1. Đại tu giao diện Trình đọc 'Tĩnh Mực': thanh trạng thái trên bỏ tên truyện/tác giả (hiển thị Wi-Fi, Bluetooth, tai nghe, đèn); Topbar tối giản (Back | Tên truyện | Bookmark, KOSync, Ghi Mực) và Botbar 2 dòng (Mục lục + Kệ sách | Tiện ích | Play/Stop | Chế độ mực | Cài đặt)\n2. Toàn bộ Thiết lập mở popup dưới lên 2/3 màn hình + droplist thông minh: Mục lục (tìm kiếm/sort/thống kê, giữa trang kèm dấu chấm ở cuối, -10/< / >/+10), Kệ sách 1 bìa/hàng, Tiện ích lọc Chợ Mực, Play đọc từ đoạn đầu trang, Cài đặt Trang | Chữ (mặc định) | Đọc (Thụt lề song hành Trái/Đều/Giữa, Đậm 16 thang xám chỉ tác động chữ sách, Sắc nét chữ 'Mảnh đen' nét căng, Khung sách chỉ bao vùng chữ)\n3. Đồng bộ 4 tầng zMuc <-> zTudio (reader_sheet.*, on_reader_toolbar, on_reader_sheet, y1=1110) và giữ nguyên chuẩn bảo vệ pin (< 2% qua đêm) & stack RISC-V < 4 KB",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.22/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.24/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 5016112,
-      "sha256": "2b99d85f4c639dd7ca003cb9f91eab80a738e7ac28dc7793cf94eff6f80f249c"
+      "size": 5083184,
+      "sha256": "63b7ee85d5ee39efff411ae0714264d042e94ec10ae4e812692faf6f6a6acb77"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.22/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.24/zMuc_metalio47_full.bin",
       "offset": "0x0",
-      "size": 5081648,
-      "sha256": "8d36dd6c1bd222349ffac989fa41a5edd803f32661a5be4561653b0cd2418473"
+      "size": 5148720,
+      "sha256": "fe5c295ca5b3a820ff4707c3bad8651a59ae0ddbb7ae902d6774e458c181c21b"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.22/bootloader.bin",
+      "path": "/releases/v0.8.24/bootloader.bin",
       "offset": "0x2000",
       "size": 22448,
       "sha256": "f001e91c7c11823507a0e8049a33abbb7f2d966b4554099ef7b366dcdbb3532e"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.22/partitions.bin",
+      "path": "/releases/v0.8.24/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.22/ota_data_initial.bin",
+      "path": "/releases/v0.8.24/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
