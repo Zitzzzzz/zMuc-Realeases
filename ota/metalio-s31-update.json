@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.30",
+  "version": "0.8.31",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.30/zMuc_metalio47_firmware.bin",
-  "sha256": "669aa93c1654c67afb563b25ef45bfd3a6ded387fbc8f6ffca20bebf2026d785",
-  "notes": "1. Khôi phục toàn bộ kỹ thuật chế độ đọc & lật trang v0.8.27: Chuẩn (Giấy sắc 20p GL20-Full16 12B/16W), Mực Đậm (+3/16, 15/16, Siêu mịn 37p GL37), Giấy Sắc (-2/16, 12/16, Nhanh 14p GL14-FastAA) & bảng halo LUT/tăng đậm v0.8.27 khắc phục triệt để lỗi dính trang mờ chữ trên màn hình thật\n2. Giữ nguyên chống chảy mực bảng Thiết lập trình đọc (GL20-Full16 / GL49-JetNight + CPU boost) & chế độ Đen sâu nền đen đặc GC54 + GL49-JetNight từ v0.8.28\n3. Di trú NVS rdr_def_v30 tự động đưa preset mặc định về chuẩn v0.8.27 và đồng bộ 4 tầng zTudio",
-  "size": 5142144
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.31/zMuc_metalio47_firmware.bin",
+  "sha256": "1d4a9ad00f3bea5712491deaf501b47a82d05b895f27651c4ce7678e126f0f8b",
+  "notes": "1. Khắc phục triệt để lỗi mực chỗ đen chỗ xám & vỡ nét cong (v0.8.26..v0.8.30): nâng cấp Giấy sắc 24p (GL24-Full16 14B/18W) & Nhanh 18p (GL18-FastAA 12B/15W 14/14 bậc xám tách biệt), thay công thức đổi xám ngược cực tính bằng đồng bộ rail đen + đuôi gốc hiệu chuẩn trên mọi chuyển tiếp nền cũ khác trắng (hết lỗ trắng / dính đen)\n2. Khôi phục đường cong quang học LUT mượt chuẩn v0.8.26 + độ đậm Chuẩn 12/16 (bỏ nhân đôi làm tối quá đà v0.8.27), in đậm nhãn CHƯƠNG & chân trang Tr./% màu mực đen sắc nét đồng bộ đồng hồ 0x00\n3. Bảo toàn toàn bộ chống chảy mực (HOLD=3, 0..14->same=0, VCOM trung tính, panel anti-bleed) & Đêm đen sâu GC54 + GL49-JetNight; di trú NVS rdr_def_v31",
+  "size": 5143344
 }
