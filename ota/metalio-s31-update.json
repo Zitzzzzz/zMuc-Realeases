@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.26",
+  "version": "0.8.27",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.26/zMuc_metalio47_firmware.bin",
-  "sha256": "9e2cc7f85c280662dde4ead8b4937d0569d477e197759331083254f2e20368d6",
-  "notes": "1. GL20-Full16 clean-room waveform (20 pha ~222 ms, giữ trọn 16 mức xám AA, 0 chớp đen pre-flash, khóa mực 0->0 = 3B Light Mode, cô lập GL48-DeepNight Chế độ Đêm)\n2. Bộ giải phản xạ quang học vật lý E0470A14 (1 LUT duy nhất 256B, mặc định Quang học +10‰/-8‰ Mảnh đen)\n3. Bộ dò xám 32-bit SWAR (transition_gray_changed) + phạm vi làm mịn smooth_scope (Tắt | Sách | Toàn bộ) + đồng bộ 4 tầng zMuc <-> zTudio\n4. Chợ Font bổ sung bộ chữ đọc sách Literata/Bitter/ChareInk/OpenSans (0 B Flash) & build_sd_font_pack BeVietnamPro-zMuc",
-  "size": 5137056
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.27/zMuc_metalio47_firmware.bin",
+  "sha256": "6efc4c7c34a4e15fd2c0c22deb35a814f4f30ec6babae688914cae5ea2cb79d2",
+  "notes": "1. Sửa triệt để lỗi chảy mực E0470A14: loại bỏ xung 0->0=3B, tăng HOLD=3 (36ms xả tụ), cân bằng tỷ lệ tẩy trắng W>B (GL20 16W/12B, Nhanh 14p 11W/9B, DU11 8W/7B)\n2. Giảm mạnh độ trễ lật trang xuống <300ms: giữ DFS 320MHz trọn chu kỳ paint+diff+ghost, loại bỏ LUT pow() thừa, bỏ trễ 340ms trang chữ thuần, đánh thức chạm tức thì\n3. Phân cấp rõ rệt 3 chế độ lật (Nhanh 14p / Giấy sắc 20p / Siêu mịn 37p) & 3 mẫu mực ngày (Chuẩn / Giấy sắc / Đậm mực) tối đa tương phản & độ nét",
+  "size": 5139824
 }
