@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.27",
+  "version": "0.8.28",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.27/zMuc_metalio47_firmware.bin",
-  "sha256": "6efc4c7c34a4e15fd2c0c22deb35a814f4f30ec6babae688914cae5ea2cb79d2",
-  "notes": "1. Sửa triệt để lỗi chảy mực E0470A14: loại bỏ xung 0->0=3B, tăng HOLD=3 (36ms xả tụ), cân bằng tỷ lệ tẩy trắng W>B (GL20 16W/12B, Nhanh 14p 11W/9B, DU11 8W/7B)\n2. Giảm mạnh độ trễ lật trang xuống <300ms: giữ DFS 320MHz trọn chu kỳ paint+diff+ghost, loại bỏ LUT pow() thừa, bỏ trễ 340ms trang chữ thuần, đánh thức chạm tức thì\n3. Phân cấp rõ rệt 3 chế độ lật (Nhanh 14p / Giấy sắc 20p / Siêu mịn 37p) & 3 mẫu mực ngày (Chuẩn / Giấy sắc / Đậm mực) tối đa tương phản & độ nét",
-  "size": 5139824
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.28/zMuc_metalio47_firmware.bin",
+  "sha256": "0bddbe39e61a82c92a2a4bdd124e4dc34a7c0539ce472e6402420ec465b78898",
+  "notes": "1. Diệt triệt để chảy mực khi mở Thiết lập trình đọc: định tuyến panel/toolbar/highlight sang GL20-Full16 (giữ nguyên đuôi nhả trắng xám nhạt 15->10..14 & 0 xung đen mồi) / GL49-JetNight thay panel37 & E0470 thô\n2. Chuẩn hóa 4 chế độ lật (Sắc 1-bit tức thì / Mềm 15p cân bằng / Mịn 20p siêu mịn / Sóng) không ghi số pha lên giao diện, phân cấp rõ 3 mẫu mực: Giấy sắc (-2/16, Sắc), Mực (0/16, Mềm), Đậm (+1.5/16 chuẩn xác, Mịn)\n3. Sửa triệt để chế độ Đen (ghost chữ đen trên nền xám): thêm khóa đen bão hòa GC54-DeepBlackLock (18W+23B) và neo nền 0->0=3B + 15->15=1W trên GL49-JetNight + sửa lỗi bg=1 trong zforge_store_mgr",
+  "size": 5141200
 }
