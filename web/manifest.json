@@ -1,47 +1,47 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.29",
-  "debug_build": "zMuc OS v0.8.29",
+  "version": "0.8.30",
+  "debug_build": "zMuc OS v0.8.30",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. Khắc phục triệt để vỡ nét cong & hụt thịt chữ ở chế độ Mực và Giấy sắc: tái thiết kế GL15-Soft16 (15p: ngưỡng thắng stiction ED047TC2 11B->6B) và GL20-Full16 (20p: 13B->9B chuẩn GL37), giữ Giấy sắc trên 16 sắc xám Mềm mượt thay vì nhị phân 1-bit\n2. Nâng cấp DU14 (Sắc 1-bit: 10B/11W) sâu đen hơn 43%, hạ ngưỡng cắt halo Quang học (18/20/24) để vai cong chữ mượt tròn, và bỏ trừ ngầm base_permille ở Giấy sắc\n3. Giữ nguyên bộ tối ưu v0.8.28: chống chảy mực Thiết lập trình đọc, bỏ số pha khỏi tên kiểu lật, Đậm +1.5/16 chuẩn xác và nền Đen sâu GC54 + GL49-JetNight",
+  "notes": "1. Khôi phục toàn bộ kỹ thuật chế độ đọc & lật trang v0.8.27: Chuẩn (Giấy sắc 20p GL20-Full16 12B/16W), Mực Đậm (+3/16, 15/16, Siêu mịn 37p GL37), Giấy Sắc (-2/16, 12/16, Nhanh 14p GL14-FastAA) & bảng halo LUT/tăng đậm v0.8.27 khắc phục triệt để lỗi dính trang mờ chữ trên màn hình thật\n2. Giữ nguyên chống chảy mực bảng Thiết lập trình đọc (GL20-Full16 / GL49-JetNight + CPU boost) & chế độ Đen sâu nền đen đặc GC54 + GL49-JetNight từ v0.8.28\n3. Di trú NVS rdr_def_v30 tự động đưa preset mặc định về chuẩn v0.8.27 và đồng bộ 4 tầng zTudio",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.29/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.30/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 5141600,
-      "sha256": "6d054e6e9adbc3753203fc90213ce1c5adfa60f17b06a99d837b37b8f9e69976"
+      "size": 5142144,
+      "sha256": "669aa93c1654c67afb563b25ef45bfd3a6ded387fbc8f6ffca20bebf2026d785"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.29/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.30/zMuc_metalio47_full.bin",
       "offset": "0x0",
-      "size": 5207136,
-      "sha256": "8d78d75769dbded00400b9fe7fefbdf06bab287ede615983290d2648e1b949f5"
+      "size": 5207680,
+      "sha256": "6a7ecc7e152d4b630a2d10257e7a8f5f73b11d7ae31479da92c798775b777c62"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.29/bootloader.bin",
+      "path": "/releases/v0.8.30/bootloader.bin",
       "offset": "0x2000",
       "size": 22448,
       "sha256": "f001e91c7c11823507a0e8049a33abbb7f2d966b4554099ef7b366dcdbb3532e"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.29/partitions.bin",
+      "path": "/releases/v0.8.30/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.29/ota_data_initial.bin",
+      "path": "/releases/v0.8.30/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
