@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.28",
+  "version": "0.8.29",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.28/zMuc_metalio47_firmware.bin",
-  "sha256": "0bddbe39e61a82c92a2a4bdd124e4dc34a7c0539ce472e6402420ec465b78898",
-  "notes": "1. Diệt triệt để chảy mực khi mở Thiết lập trình đọc: định tuyến panel/toolbar/highlight sang GL20-Full16 (giữ nguyên đuôi nhả trắng xám nhạt 15->10..14 & 0 xung đen mồi) / GL49-JetNight thay panel37 & E0470 thô\n2. Chuẩn hóa 4 chế độ lật (Sắc 1-bit tức thì / Mềm 15p cân bằng / Mịn 20p siêu mịn / Sóng) không ghi số pha lên giao diện, phân cấp rõ 3 mẫu mực: Giấy sắc (-2/16, Sắc), Mực (0/16, Mềm), Đậm (+1.5/16 chuẩn xác, Mịn)\n3. Sửa triệt để chế độ Đen (ghost chữ đen trên nền xám): thêm khóa đen bão hòa GC54-DeepBlackLock (18W+23B) và neo nền 0->0=3B + 15->15=1W trên GL49-JetNight + sửa lỗi bg=1 trong zforge_store_mgr",
-  "size": 5141200
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.29/zMuc_metalio47_firmware.bin",
+  "sha256": "6d054e6e9adbc3753203fc90213ce1c5adfa60f17b06a99d837b37b8f9e69976",
+  "notes": "1. Khắc phục triệt để vỡ nét cong & hụt thịt chữ ở chế độ Mực và Giấy sắc: tái thiết kế GL15-Soft16 (15p: ngưỡng thắng stiction ED047TC2 11B->6B) và GL20-Full16 (20p: 13B->9B chuẩn GL37), giữ Giấy sắc trên 16 sắc xám Mềm mượt thay vì nhị phân 1-bit\n2. Nâng cấp DU14 (Sắc 1-bit: 10B/11W) sâu đen hơn 43%, hạ ngưỡng cắt halo Quang học (18/20/24) để vai cong chữ mượt tròn, và bỏ trừ ngầm base_permille ở Giấy sắc\n3. Giữ nguyên bộ tối ưu v0.8.28: chống chảy mực Thiết lập trình đọc, bỏ số pha khỏi tên kiểu lật, Đậm +1.5/16 chuẩn xác và nền Đen sâu GC54 + GL49-JetNight",
+  "size": 5141600
 }
