@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.25",
+  "version": "0.8.26",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.25/zMuc_metalio47_firmware.bin",
-  "sha256": "325e59c07c30b75f8f002c15ec401aa310452808b5d0c69bbf84d0a13af7adae",
-  "notes": "1. Sửa triệt để tìm kiếm Mục lục / Kệ sách (lỗi nhấn bàn phím bị hủy tap, giữ phím, tìm tắt số chương vd '3'->Chương 3, tiếng Việt không dấu, chế độ tìm nội dung 'Trong sách') và bổ sung Tìm kiếm Toàn cục zMuc Search Engine (ui_global_search, fuzzy gợi ý, voice command parser)\n2. Khắc phục triệt để ghosting Nền đen chữ trắng (E0470_FULL_WAVEFORM MODE_GC16 48p 18W+17B + vendor my_gl_25_0 + bổ sung 'Đen (đảo màu)' vào chế độ mực nhanh) và triệt tiêu rò rỉ chảy mực nền đọc/cài đặt (giữ VCOM trung tính + white tick 15->15)\n3. Tích hợp Chợ Font (/api/zmuc/fonts?q=...) ngay trong Tab Chữ trình đọc (popup 2/3 màn hình không rời sách, tìm kiếm live, tải TTF và áp dụng tức thì)\n4. Sửa mặc định thanh tiến trình 'Dưới chữ' (NVS rdr_def_v25), sửa Ẩn đầu trang ẩn luôn status bar, cân bằng dòng dọc đều mép trên/dưới trong Khung sách, mở rộng Margin 2 bên 0..80px & trên/dưới 0..72px, đưa Cách dòng ra Tab Trang, thêm Vị trí nét dẫn dòng (-8..+8) + Nét liền, nút Reset theo từng tab và đồng bộ 4 tầng zMuc <-> zTudio",
-  "size": 5134064
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.26/zMuc_metalio47_firmware.bin",
+  "sha256": "9e2cc7f85c280662dde4ead8b4937d0569d477e197759331083254f2e20368d6",
+  "notes": "1. GL20-Full16 clean-room waveform (20 pha ~222 ms, giữ trọn 16 mức xám AA, 0 chớp đen pre-flash, khóa mực 0->0 = 3B Light Mode, cô lập GL48-DeepNight Chế độ Đêm)\n2. Bộ giải phản xạ quang học vật lý E0470A14 (1 LUT duy nhất 256B, mặc định Quang học +10‰/-8‰ Mảnh đen)\n3. Bộ dò xám 32-bit SWAR (transition_gray_changed) + phạm vi làm mịn smooth_scope (Tắt | Sách | Toàn bộ) + đồng bộ 4 tầng zMuc <-> zTudio\n4. Chợ Font bổ sung bộ chữ đọc sách Literata/Bitter/ChareInk/OpenSans (0 B Flash) & build_sd_font_pack BeVietnamPro-zMuc",
+  "size": 5137056
 }
