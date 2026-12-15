@@ -1,47 +1,47 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.24",
-  "debug_build": "zMuc OS v0.8.24",
+  "version": "0.8.25",
+  "debug_build": "zMuc OS v0.8.25",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. Đại tu giao diện Trình đọc 'Tĩnh Mực': thanh trạng thái trên bỏ tên truyện/tác giả (hiển thị Wi-Fi, Bluetooth, tai nghe, đèn); Topbar tối giản (Back | Tên truyện | Bookmark, KOSync, Ghi Mực) và Botbar 2 dòng (Mục lục + Kệ sách | Tiện ích | Play/Stop | Chế độ mực | Cài đặt)\n2. Toàn bộ Thiết lập mở popup dưới lên 2/3 màn hình + droplist thông minh: Mục lục (tìm kiếm/sort/thống kê, giữa trang kèm dấu chấm ở cuối, -10/< / >/+10), Kệ sách 1 bìa/hàng, Tiện ích lọc Chợ Mực, Play đọc từ đoạn đầu trang, Cài đặt Trang | Chữ (mặc định) | Đọc (Thụt lề song hành Trái/Đều/Giữa, Đậm 16 thang xám chỉ tác động chữ sách, Sắc nét chữ 'Mảnh đen' nét căng, Khung sách chỉ bao vùng chữ)\n3. Đồng bộ 4 tầng zMuc <-> zTudio (reader_sheet.*, on_reader_toolbar, on_reader_sheet, y1=1110) và giữ nguyên chuẩn bảo vệ pin (< 2% qua đêm) & stack RISC-V < 4 KB\n4. Tích hợp từ điển ngoại tuyến zDict (ZDC1 block-zlib): tra từ 1 chạm từ popup bôi đen, phát âm zTTS, Sổ từ vựng (/sdcard/.zmuc/vocab.json), nạp .zdict qua Wi-Fi (/dict-upload), đồng bộ 4 tầng dict_popup/on_dict_popup & zTudio .zdict Builder Lab",
+  "notes": "1. Sửa triệt để tìm kiếm Mục lục / Kệ sách (lỗi nhấn bàn phím bị hủy tap, giữ phím, tìm tắt số chương vd '3'->Chương 3, tiếng Việt không dấu, chế độ tìm nội dung 'Trong sách') và bổ sung Tìm kiếm Toàn cục zMuc Search Engine (ui_global_search, fuzzy gợi ý, voice command parser)\n2. Khắc phục triệt để ghosting Nền đen chữ trắng (E0470_FULL_WAVEFORM MODE_GC16 48p 18W+17B + vendor my_gl_25_0 + bổ sung 'Đen (đảo màu)' vào chế độ mực nhanh) và triệt tiêu rò rỉ chảy mực nền đọc/cài đặt (giữ VCOM trung tính + white tick 15->15)\n3. Tích hợp Chợ Font (/api/zmuc/fonts?q=...) ngay trong Tab Chữ trình đọc (popup 2/3 màn hình không rời sách, tìm kiếm live, tải TTF và áp dụng tức thì)\n4. Sửa mặc định thanh tiến trình 'Dưới chữ' (NVS rdr_def_v25), sửa Ẩn đầu trang ẩn luôn status bar, cân bằng dòng dọc đều mép trên/dưới trong Khung sách, mở rộng Margin 2 bên 0..80px & trên/dưới 0..72px, đưa Cách dòng ra Tab Trang, thêm Vị trí nét dẫn dòng (-8..+8) + Nét liền, nút Reset theo từng tab và đồng bộ 4 tầng zMuc <-> zTudio",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.24/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.25/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 5084528,
-      "sha256": "612e94b3b983df57b6d7ef419d4b56a20db80c2ea6afaf4dbbff0b7dda929207"
+      "size": 5134064,
+      "sha256": "325e59c07c30b75f8f002c15ec401aa310452808b5d0c69bbf84d0a13af7adae"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.24/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.25/zMuc_metalio47_full.bin",
       "offset": "0x0",
-      "size": 5150064,
-      "sha256": "04afa4fc88a6b4c1d1dcc64b78e972828d8d6fed0a579053f721a168996f4586"
+      "size": 5199600,
+      "sha256": "4f37090f73656ee43a9180899cfd2c550fe0b1397129c011fd6819041751e628"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.24/bootloader.bin",
+      "path": "/releases/v0.8.25/bootloader.bin",
       "offset": "0x2000",
       "size": 22448,
       "sha256": "f001e91c7c11823507a0e8049a33abbb7f2d966b4554099ef7b366dcdbb3532e"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.24/partitions.bin",
+      "path": "/releases/v0.8.25/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.24/ota_data_initial.bin",
+      "path": "/releases/v0.8.25/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
