@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.32",
+  "version": "0.8.33",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.32/zMuc_metalio47_firmware.bin",
-  "sha256": "80bef072b0ee1cea3dcdc1f9ae91bfcd16569daea6ac9d999f7a4e8e70b0eb05",
-  "notes": "1. Tách riêng hoàn toàn waveform lật trang sách khỏi bảng Thiết lập để đẩy độ đen vật lý lên cực đại ED047TC2 (22B/24W): Giấy sắc GL32-JetMax16 (22B/24W, phá stiction 4..6W+22B, 0->0=4B khóa mực triệt tiêu lỗ trắng), Nhanh GL24-FastJet16 (18B/20W, 0->0=3B), Siêu mịn GL52-UltraJet16 (full GL48 + 22B/24W + rail đen +2B trên bậc AA 1..6), cùng GC53-DayJet (22B/22W) cho trang mở sách & full cleanup\n2. Giữ trọn vẹn chống chảy mực bảng Thiết lập/highlight qua GL24-PanelSafe riêng (0..14->same=0, 16B/18W) & Đêm đen sâu GC54 + GL49-JetNight\n3. Siết đường cong quang học LUT lõi đen đặc mượt 16 sắc xám (STD 28/136/0.66, BOLD 20/122/0.56, CRISP 34/146/0.76) + embolden +14‰/+12‰, Chuẩn dark=14, Đậm dark=16, Giấy sắc dark=13 (-1/16) và di trú NVS rdr_def_v32 cho toàn bộ 0..4 preset (kể cả Tùy chỉnh)",
-  "size": 5147328
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.33/zMuc_metalio47_firmware.bin",
+  "sha256": "f6aa702829f0b7870324f4ccbc6c210a92ff8958e6bdd205e46f40995e4d7dfd",
+  "notes": "1. Sửa lỗi kẹt VCOM 1200mV làm chữ xám mờ ở 16/16: display_sync_dynamic_vcom tôn trọng ZAPP_BOARD_VCOM_TRIAL_MV=2000mV (900..2000mV), chữ đạt đen tối đa 0x00\n2. Triệt tiêu chảy mực nền đọc: khôi phục strict 0..14->same=0, W>B (1.21x..1.25x), HOLD=3 trên GL26-DayClean16, GL20-FastClean16, DU20-Clean, GL49-UltraClean16, GC50-DayClean + dọn metalio_tps_cancel_prepare\n3. Tối ưu Đêm (Đen đảo màu): GL24-NightSmooth (24p đơn điệu hết giật 3 nhịp), thêm GL20-NightFast16 cho chế độ Nhanh/Tắt làm mịn, GC28-NightZeroFlash (0->0=8B, 0W — triệt tiêu chớp trắng 216ms) & chặn Sóng Đêm rò rỉ\n4. Đổi tên sắc nét (Mảnh / Đậm / Mịn) + Chuẩn -> Mực thanh và gắn preset tách biệt: Mực thanh->Mịn, Giấy sắc->Mảnh, Mực đậm->Đậm (NVS rdr_def_v33, đồng bộ zTudio)",
+  "size": 5148000
 }
