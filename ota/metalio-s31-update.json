@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.35",
+  "version": "0.8.36",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.35/zMuc_metalio47_firmware.bin",
-  "sha256": "9170c56b15100892941208d7779dc7bf2fa584e3f40fc593566b71bfebb3f2da",
-  "notes": "1. Chữ sách đen đồng nhất 0.0 (GL28/GL23/DU23/GL49 + khóa đỉnh tròn mượt LIGHT, Mực đậm +1/16)\n2. Tắt chớp Nhanh/Mực trắng, Sóng giữ 16 xám AA, tự dọn ghost khi đổi kiểu lật\n3. Sửa canh đều 2 bên + icon, đổi tên Mực sắc/Mực trắng/Mịn\n4. Chạm số về mặc định, -/+ ±1, thêm Đậm nét dẫn dòng (1..10)",
-  "size": 5155440
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.36/zMuc_metalio47_firmware.bin",
+  "sha256": "bdfbf51b93524d45db0f8710be2553a8b8bbb5ac2d25d82a98fbdb86cd3af675",
+  "notes": "1. Chuẩn âm TTS R7: hết méo chữ studio/cao tần, nhấn nhá tự nhiên\n2. Cài mới FW tích hợp 1 giọng Bé Mực trong bộ nhớ máy /flash\n3. Chợ Mực zTore có 6 giọng (4 VTTS + Mực Nguyên + Lan Chi)\n4. Hỗ trợ Google TTS Offline (Plan C Studio .mp3 + .sync.json)",
+  "size": 5165536
 }
