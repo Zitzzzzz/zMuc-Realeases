@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.36",
+  "version": "0.8.37",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.36/zMuc_metalio47_firmware.bin",
-  "sha256": "bdfbf51b93524d45db0f8710be2553a8b8bbb5ac2d25d82a98fbdb86cd3af675",
-  "notes": "1. Chuẩn âm TTS R7: hết méo chữ studio/cao tần, nhấn nhá tự nhiên\n2. Cài mới FW tích hợp 1 giọng Bé Mực trong bộ nhớ máy /flash\n3. Chợ Mực zTore có 6 giọng (4 VTTS + Mực Nguyên + Lan Chi)\n4. Hỗ trợ Google TTS Offline (Plan C Studio .mp3 + .sync.json)",
-  "size": 5165536
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.37/zMuc_metalio47_firmware.bin",
+  "sha256": "76f26e4fb265dccc49e7fb38d888063787154aae1f90068065a50d5259199aca",
+  "notes": "1. Font & Chợ Font: droplist/Chợ Font vuốt xem trước đúng mặt chữ; xóa Caveat lỗi dấu, thêm Playwrite VN Guides, Bad Script, Andika, ComicHelvetic; gợi ý chép /sdcard/fonts & Wi-Fi Transfer\n2. Trình đọc: tiêu đề chương dùng font phụ +2 size +2 nét; căn đều 6 nút Trang; thanh bot 1 hàng Trái | tiến trình | Phải; bỏ icon mặt trời status bar\n3. Điều khiển & Toàn cục: 7 nút gọn (chạm Sun/Moon/Loa tắt nhanh); xoay màn hình 4 chiều theo kim đồng hồ trong trình đọc; quét Nhanh vẫn giữ 16 mức xám bìa sách; tắt tai AI mặc định; mở khóa 1 lần bấm nguồn; tắt nhấp nháy 3-4 lần khi đổi tab Home/Mực/Màu",
+  "size": 5183952
 }
