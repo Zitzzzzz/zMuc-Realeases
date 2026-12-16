@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.38",
+  "version": "0.8.39",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.38/zMuc_metalio47_firmware.bin",
-  "sha256": "ed2c7e84931519e614078674297840cfd0d07bc5e7163abe5fbc4541acbc45f3",
-  "notes": "1. Trình đọc: tên chương dùng font nội dung & giảm 1 bậc đậm; sửa kẹt nửa màn hình khi xoay ngang + nút xoay tròn tự ẩn sau 2s; đường dẫn dòng cuối trang; đầu trang 3 hộp (Giờ & Pin / Tên truyện / Tên chương / Ẩn) + gạt gạch ngang trên/dưới; sửa mục lục ban đêm trắng xóa; icon dấu trang gấp góc trang sách; sửa tắt thụt lề đầu dòng; bỏ chú thích ngoặc\n2. Toàn cục: bỏ Chủ máy trong Lối tắt; căn trái đồng bộ lời chào + đồng hồ giãn chữ + lịch tuần & nghiêng huy hiệu 30°; bỏ viền bấm tiến độ đọc; thêm Lịch Âm & sửa nút 15/30/60p; avatar tròn 2 chữ cái + chọn ảnh SD; bỏ gạch dọc dock dưới\n3. Thiết lập 6 nhóm mới: Bạn và sách (chữ ký châm ngôn/note sách/tự nhập lên Home & Màn chờ), Giấy và Mực (khung xem trước 1/3 màn châm ngôn), Tách & chạm, Bé Mực (sửa treo Kiểm tra Micro, bỏ bong bóng AI), Kết nối (Wi-Fi/BT/Drive/OPDS/KoSync), Hệ thống (gửi file log & mô tả lỗi về Telegram bot)",
-  "size": 5219152
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.39/zMuc_metalio47_firmware.bin",
+  "sha256": "9aeb15c1e2c9b738639df470b0a1db5911a76e680c264ac17bfb603826457d0f",
+  "notes": "1. Cập nhật logo thương hiệu chính thức zMực (vector chữ Z sách mở + M Ự C) đồng nhất trên Firmware, Khởi động, Huy hiệu, Máy ảo và Hệ thống Web (Flasher, Sim, zTore, Xưởng Mực, Truyền sách Wi-Fi)\n2. Thiết kế lại màn hình Khởi động theo chuẩn Tĩnh Ấn Bàn Đọc: logo zMực tinh gọn + hàng 5 chấm tiến trình\n3. Thiết kế lại màn hình chờ mặc định (I · Bàn Đọc) theo bố cục flat-lay nghệ thuật: bìa nổi 3D sách đang đọc, các sách trong kệ sắp đặt hữu cơ, lời chào chủ máy + lịch ngày Âm/Dương, chữ ký trạng thái, dải 4 sắc xám E-Ink & thẻ đang đọc",
+  "size": 5220704
 }
