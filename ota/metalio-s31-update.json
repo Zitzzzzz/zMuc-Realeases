@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.34",
+  "version": "0.8.35",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.34/zMuc_metalio47_firmware.bin",
-  "sha256": "22b829aadefde673ee46d2a19470001a2ed55a4bbf100bb44b3cbd23dfce835e",
-  "notes": "1. Sắc nét chữ Nổi khối (TTF_SHARP_PRINT_EMBOSS=3): LUT phản xạ quang học Carta 1200 bo tròn + đẩy nét thân TARGET_NORMAL (4-segment Tab Chữ + popup + theme_v2 + Lua + 4-tier zTudio)\n2. Lật trang 1-pass dual-waveform tự động dọn vùng ghost cục bộ (< 55% chiều cao đọc): e0470_update_regions() ghép GL20/GL26 + GL49-UltraClean16 trong 1 lượt quét, bảo toàn 0..14->same=0 chống chảy mực Ngày\n3. Tăng tốc prefetch trang sau (8ms / 16 dòng) + hâm nóng glyph một lần (ttf_warm_glyphs_px, bảo vệ PSRAM > 3 MiB) giúp lật trang tức thì kể cả khi trang có ảnh/nền\n4. Chống phai chữ khi rỗi tiết kiệm pin (0 / 5 / 10 / 30 phút, tắt mặc định): tự làm sạch 1 lần mỗi trang tĩnh khi đang đọc, tôn trọng Siêu tiết kiệm pin và không đánh thức light/deep sleep",
-  "size": 5152336
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.35/zMuc_metalio47_firmware.bin",
+  "sha256": "9170c56b15100892941208d7779dc7bf2fa584e3f40fc593566b71bfebb3f2da",
+  "notes": "1. Chữ sách đen đồng nhất 0.0 (GL28/GL23/DU23/GL49 + khóa đỉnh tròn mượt LIGHT, Mực đậm +1/16)\n2. Tắt chớp Nhanh/Mực trắng, Sóng giữ 16 xám AA, tự dọn ghost khi đổi kiểu lật\n3. Sửa canh đều 2 bên + icon, đổi tên Mực sắc/Mực trắng/Mịn\n4. Chạm số về mặc định, -/+ ±1, thêm Đậm nét dẫn dòng (1..10)",
+  "size": 5155440
 }
