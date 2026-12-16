@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.37",
+  "version": "0.8.38",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.37/zMuc_metalio47_firmware.bin",
-  "sha256": "76f26e4fb265dccc49e7fb38d888063787154aae1f90068065a50d5259199aca",
-  "notes": "1. Font & Chợ Font: droplist/Chợ Font vuốt xem trước đúng mặt chữ; xóa Caveat lỗi dấu, thêm Playwrite VN Guides, Bad Script, Andika, ComicHelvetic; gợi ý chép /sdcard/fonts & Wi-Fi Transfer\n2. Trình đọc: tiêu đề chương dùng font phụ +2 size +2 nét; căn đều 6 nút Trang; thanh bot 1 hàng Trái | tiến trình | Phải; bỏ icon mặt trời status bar\n3. Điều khiển & Toàn cục: 7 nút gọn (chạm Sun/Moon/Loa tắt nhanh); xoay màn hình 4 chiều theo kim đồng hồ trong trình đọc; quét Nhanh vẫn giữ 16 mức xám bìa sách; tắt tai AI mặc định; mở khóa 1 lần bấm nguồn; tắt nhấp nháy 3-4 lần khi đổi tab Home/Mực/Màu",
-  "size": 5183952
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.38/zMuc_metalio47_firmware.bin",
+  "sha256": "ed2c7e84931519e614078674297840cfd0d07bc5e7163abe5fbc4541acbc45f3",
+  "notes": "1. Trình đọc: tên chương dùng font nội dung & giảm 1 bậc đậm; sửa kẹt nửa màn hình khi xoay ngang + nút xoay tròn tự ẩn sau 2s; đường dẫn dòng cuối trang; đầu trang 3 hộp (Giờ & Pin / Tên truyện / Tên chương / Ẩn) + gạt gạch ngang trên/dưới; sửa mục lục ban đêm trắng xóa; icon dấu trang gấp góc trang sách; sửa tắt thụt lề đầu dòng; bỏ chú thích ngoặc\n2. Toàn cục: bỏ Chủ máy trong Lối tắt; căn trái đồng bộ lời chào + đồng hồ giãn chữ + lịch tuần & nghiêng huy hiệu 30°; bỏ viền bấm tiến độ đọc; thêm Lịch Âm & sửa nút 15/30/60p; avatar tròn 2 chữ cái + chọn ảnh SD; bỏ gạch dọc dock dưới\n3. Thiết lập 6 nhóm mới: Bạn và sách (chữ ký châm ngôn/note sách/tự nhập lên Home & Màn chờ), Giấy và Mực (khung xem trước 1/3 màn châm ngôn), Tách & chạm, Bé Mực (sửa treo Kiểm tra Micro, bỏ bong bóng AI), Kết nối (Wi-Fi/BT/Drive/OPDS/KoSync), Hệ thống (gửi file log & mô tả lỗi về Telegram bot)",
+  "size": 5219152
 }
