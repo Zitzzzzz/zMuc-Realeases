@@ -1,50 +1,57 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.35",
-  "debug_build": "zMuc OS v0.8.35",
+  "version": "0.8.36",
+  "debug_build": "zMuc OS v0.8.36",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. Chữ sách đen đồng nhất 0.0 (GL28/GL23/DU23/GL49 + khóa đỉnh tròn mượt LIGHT, Mực đậm +1/16)\n2. Tắt chớp Nhanh/Mực trắng, Sóng giữ 16 xám AA, tự dọn ghost khi đổi kiểu lật\n3. Sửa canh đều 2 bên + icon, đổi tên Mực sắc/Mực trắng/Mịn\n4. Chạm số về mặc định, -/+ ±1, thêm Đậm nét dẫn dòng (1..10)",
+  "notes": "1. Chuẩn âm TTS R7: hết méo chữ studio/cao tần, nhấn nhá tự nhiên\n2. Cài mới FW tích hợp 1 giọng Bé Mực trong bộ nhớ máy /flash\n3. Chợ Mực zTore có 6 giọng (4 VTTS + Mực Nguyên + Lan Chi)\n4. Hỗ trợ Google TTS Offline (Plan C Studio .mp3 + .sync.json)",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.35/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.36/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 5155440,
-      "sha256": "9170c56b15100892941208d7779dc7bf2fa584e3f40fc593566b71bfebb3f2da"
+      "size": 5165536,
+      "sha256": "bdfbf51b93524d45db0f8710be2553a8b8bbb5ac2d25d82a98fbdb86cd3af675"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.35/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.36/zMuc_metalio47_full.bin",
       "offset": "0x0",
-      "size": 5220976,
-      "sha256": "4ca82c9d8a8a233762019523aa4cfa502d15343f79fb9b367973d5102294a68f"
+      "size": 16449536,
+      "sha256": "2ac96f719d640d14d26f2849f4a6e9c2abf8d7d26a78fc57c770d9b5314d008f"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.35/bootloader.bin",
+      "path": "/releases/v0.8.36/bootloader.bin",
       "offset": "0x2000",
       "size": 22448,
       "sha256": "f001e91c7c11823507a0e8049a33abbb7f2d966b4554099ef7b366dcdbb3532e"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.35/partitions.bin",
+      "path": "/releases/v0.8.36/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.35/ota_data_initial.bin",
+      "path": "/releases/v0.8.36/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    "storage": {
+      "file": "storage.bin",
+      "path": "/releases/v0.8.36/storage.bin",
+      "offset": "0xA10000",
+      "size": 5898240,
+      "sha256": "b54154ef1b819e9c23355691bcf7599f678f342466e63b1f99609511f9c6577f"
     }
   }
 }
