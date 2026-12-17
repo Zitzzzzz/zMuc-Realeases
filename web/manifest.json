@@ -1,57 +1,57 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.42",
-  "debug_build": "zMuc OS v0.8.42",
+  "version": "0.8.43",
+  "debug_build": "zMuc OS v0.8.43",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. Khắc phục lỗi đầu đọc USB nhấp nháy chờ kết nối & mất ~5 phút mới nhận ổ đĩa trên Windows: khóa xung CPU 320 MHz trong lúc bật USB MSC để DFS 40 MHz & MSPI cache freeze không làm đứt kết nối USB HS\n2. Bổ sung phản hồi chuẩn SCSI Windows 10/11 (MODE SENSE 10, REPORT LUNS, VERIFY 10, EVENT STATUS, SYNCHRONIZE CACHE 16), khoảng nghỉ SE0 khi chuyển cổng USB-C và xác thực đọc SD trước khi mở ổ đĩa\n3. Giảm bộ đệm MSC xuống 8 KiB đồng bộ 1:1 DMA SDMMC 64-byte, đưa buffer 512 B khỏi stack TinyUSB và chống rung trạng thái bằng vẽ cục bộ MODE_DU",
+  "notes": "1. Tối ưu & dọn gọn FW thu hồi vùng trống lớn trên ota_0: giữ nguyên 100% tính năng, giao diện, 116 icon, 100 huy hiệu và giọng Bé Mực cài sẵn (0 bước chép tay thẻ SD)\n2. Nén zlib-9 cho toàn bộ 116 icon (ui_icon_masks_zlib, tự giải nén 1 lần vào PSRAM) và gzip-9 cho trang nạp sách upload.html; gỡ bỏ module FreeType psnames không dùng\n3. Chuyển mặc định -Os (giữ -O2 cho đường dẫn nóng EPD/font/audio), tinh gọn cấu hình TLS client-only/Common CA/NimBLE và sửa lỗi cắt cụt sổ từ vocab.json >64 KiB",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.42/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.43/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 5232464,
-      "sha256": "18a8ac25bac620cec500dc1e1458839ec6c4e67a25bcb42048b018f5f3c6cf22"
+      "size": 4159408,
+      "sha256": "1c30d92177add0658c1378a93be4573254a76d6c0d562475a2aea7f855c924a8"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.42/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.43/zMuc_metalio47_full.bin",
       "offset": "0x0",
       "size": 16449536,
-      "sha256": "b5a0900a984894e6bfbe91e2a5bc86327be074c0f9a9f3ffec079024204e86d2"
+      "sha256": "8568c3007eea4266d9343de891704761aecb31ec520737c094ac2c6fc2cac3d5"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.42/bootloader.bin",
+      "path": "/releases/v0.8.43/bootloader.bin",
       "offset": "0x2000",
-      "size": 22448,
-      "sha256": "f001e91c7c11823507a0e8049a33abbb7f2d966b4554099ef7b366dcdbb3532e"
+      "size": 20976,
+      "sha256": "996ab8d8963276ba433059d7282d852cfd3d71efbce216f3007476c8581b9156"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.42/partitions.bin",
+      "path": "/releases/v0.8.43/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.42/ota_data_initial.bin",
+      "path": "/releases/v0.8.43/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
     },
     "storage": {
       "file": "storage.bin",
-      "path": "/releases/v0.8.42/storage.bin",
+      "path": "/releases/v0.8.43/storage.bin",
       "offset": "0xA10000",
       "size": 5898240,
-      "sha256": "f372effdf97978cf91456056dfb66250d592d073d59edfcdbbfaf2af17cd78a3"
+      "sha256": "81c5ab5fbd01804e490b758e538c60c88847a74324f9727295ea8481293b784d"
     }
   }
 }
