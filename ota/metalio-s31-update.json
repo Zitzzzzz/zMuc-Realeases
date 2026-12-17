@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.43",
+  "version": "0.8.44",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.43/zMuc_metalio47_firmware.bin",
-  "sha256": "1c30d92177add0658c1378a93be4573254a76d6c0d562475a2aea7f855c924a8",
-  "notes": "1. Tối ưu & dọn gọn FW thu hồi vùng trống lớn trên ota_0: giữ nguyên 100% tính năng, giao diện, 116 icon, 100 huy hiệu và giọng Bé Mực cài sẵn (0 bước chép tay thẻ SD)\n2. Nén zlib-9 cho toàn bộ 116 icon (ui_icon_masks_zlib, tự giải nén 1 lần vào PSRAM) và gzip-9 cho trang nạp sách upload.html; gỡ bỏ module FreeType psnames không dùng\n3. Chuyển mặc định -Os (giữ -O2 cho đường dẫn nóng EPD/font/audio), tinh gọn cấu hình TLS client-only/Common CA/NimBLE và sửa lỗi cắt cụt sổ từ vocab.json >64 KiB",
-  "size": 4159408
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.44/zMuc_metalio47_firmware.bin",
+  "sha256": "93c5930f0f61ce1b681ed5f17bc1a8159a8e2cd756cf1c22871b24713b3cc5c2",
+  "notes": "1. Ứng dụng Từ điển & Thẻ từ SM-2 chuyên sâu (4 tab: Tra đa từ điển <2ms, Ôn thẻ MODE_DU lật nhanh & Về trang sách gốc, Nghe thụ động tắt màn hình tiết kiệm pin, Thống kê 7 ngày + Bộ thẻ .zdeck/.tsv & Xuất Anki TSV)\n2. Lớp phủ Tra từ nhanh toàn cục (ui_dict_overlay) từ Menu Lệch Trái hỗ trợ đầy đủ token giao diện zTudio\n3. Màn hình chờ VII · Từ Vựng (thẻ SM-2 theo giờ, hook Lua on_standby_vocab, xuất 10 ảnh BMP 684x1216 vào /sdcard/standby) & Trình tạo .zdeck trên zTudio",
+  "size": 4198832
 }
