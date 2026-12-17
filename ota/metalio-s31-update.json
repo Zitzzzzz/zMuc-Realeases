@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.39",
+  "version": "0.8.40",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.39/zMuc_metalio47_firmware.bin",
-  "sha256": "9aeb15c1e2c9b738639df470b0a1db5911a76e680c264ac17bfb603826457d0f",
-  "notes": "1. Cập nhật logo thương hiệu chính thức zMực (vector chữ Z sách mở + M Ự C) đồng nhất trên Firmware, Khởi động, Huy hiệu, Máy ảo và Hệ thống Web (Flasher, Sim, zTore, Xưởng Mực, Truyền sách Wi-Fi)\n2. Thiết kế lại màn hình Khởi động theo chuẩn Tĩnh Ấn Bàn Đọc: logo zMực tinh gọn + hàng 5 chấm tiến trình\n3. Thiết kế lại màn hình chờ mặc định (I · Bàn Đọc) theo bố cục flat-lay nghệ thuật: bìa nổi 3D sách đang đọc, các sách trong kệ sắp đặt hữu cơ, lời chào chủ máy + lịch ngày Âm/Dương, chữ ký trạng thái, dải 4 sắc xám E-Ink & thẻ đang đọc",
-  "size": 5220704
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.40/zMuc_metalio47_firmware.bin",
+  "sha256": "035b05b1e934d2b663d709d2fae04c65e73521250c612848a560359080ada69b",
+  "notes": "1. Gỡ bỏ hoàn toàn Plan C Studio, Google TTS và stream TTS online, giữ thuần VTTS/zTTS ngoại tuyến + AI + tải gói giọng VTTS giúp tối ưu Flash OTA và pin\n2. Nâng cấp trình Sách nói theo chuẩn Z-Truyen: 4 chế độ (Bìa, Chill 5 mood & quote, Danh sách hàng đợi/đã lưu JSON, Góc Lofi & mixer nhạc nền BGM)\n3. Tích hợp trình duyệt & stream trực tiếp MP3/WAV HTTP Range 206 từ Google Drive ngay trong Sách nói và Z-Truyen",
+  "size": 5228784
 }
