@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.46",
+  "version": "0.8.47",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.46/zMuc_metalio47_firmware.bin",
-  "sha256": "29bf24ecbad6bbfd9aad2cf6115f981eca77fb9f459e85ca2dec368e73fe56e0",
-  "notes": "1. Điều khiển giọng nói Offline TinyML INT8 (ZWW1 'Ê Mực' 4.8 KB + ZVC1 28 lệnh 17.8 KB tải động từ /sdcard/models vào PSRAM, 0 weights trong Flash)\n2. Mặc định Push-to-Talk 0 mW trên phím cứng AI; tùy chọn rảnh tay 'Ê Mực' chỉ bật khi cắm sạc & sáng màn (VAD 2 tầng + tự tắt sau 5 phút) kèm công tắc nhanh trên thanh kéo xuống\n3. HUD Lệnh giọng nói Lua-First 2 chiều (on_voice_hud + token voice_hud trên zTudio), mở sách lai Fuzzy không dấu & trang Giọng nói & Hiệu chuẩn Mic GPIO45",
-  "size": 4256000
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.47/zMuc_metalio47_firmware.bin",
+  "sha256": "8a0f2b136b44d0a397f644dcab0f1dd68fc2dad7fff538be6597ce3d8725b643",
+  "notes": "1. Định dạng giọng đọc độc quyền .ztts v1 (Ed25519 + AES-256-CTR DMA, hỗ trợ Fleet zMuc & khóa eFuse thiết bị, tương thích ngược .vtts)\n2. Bảo mật Kho giọng nói zTore bằng chữ ký HMAC-SHA256 kèm timestamp ±300s và giới hạn 5 lượt/giờ/thiết bị\n3. Tự động chuyển giọng Song ngữ Anh–Việt theo từng cụm từ (kèm công tắc & huy hiệu [zTTS] trên Settings, Trình phát TTS và hook Lua on_tts_dock)",
+  "size": 4269296
 }
