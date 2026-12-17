@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.44",
+  "version": "0.8.45",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.44/zMuc_metalio47_firmware.bin",
-  "sha256": "93c5930f0f61ce1b681ed5f17bc1a8159a8e2cd756cf1c22871b24713b3cc5c2",
-  "notes": "1. Ứng dụng Từ điển & Thẻ từ SM-2 chuyên sâu (4 tab: Tra đa từ điển <2ms, Ôn thẻ MODE_DU lật nhanh & Về trang sách gốc, Nghe thụ động tắt màn hình tiết kiệm pin, Thống kê 7 ngày + Bộ thẻ .zdeck/.tsv & Xuất Anki TSV)\n2. Lớp phủ Tra từ nhanh toàn cục (ui_dict_overlay) từ Menu Lệch Trái hỗ trợ đầy đủ token giao diện zTudio\n3. Màn hình chờ VII · Từ Vựng (thẻ SM-2 theo giờ, hook Lua on_standby_vocab, xuất 10 ảnh BMP 684x1216 vào /sdcard/standby) & Trình tạo .zdeck trên zTudio",
-  "size": 4198832
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.45/zMuc_metalio47_firmware.bin",
+  "sha256": "10e6f7611d66f747ff8b4ca36fa1e620206341ccb1a4471a29ca8830c45ea662",
+  "notes": "1. Trình đọc Song ngữ 2 tầng (Xen kẽ, Rèm che chạm để mở, Chia đôi) + Dịch ngoại tuyến ZDC1 & AI BYOK kèm lưu cache .ztr và bấm '+ Lưu cả 3' vào Flashcard\n2. Word-Wise CEFR Offline (cefr_freq.bin ZCF1) tự động gạch chấm từ vựng vượt cấp (A2/B1/B2/C1) với tra nghĩa 1 chạm và nút lưu thẻ nhanh\n3. Nhại lại Shadowing A-B tốc độ mặc định 0.80x + Gương phát âm Mic GPIO45 thu-phát so sánh giọng đọc ngay trong Từ điển & Popup Đọc sách",
+  "size": 4227136
 }
