@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.42",
+  "version": "0.8.43",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.42/zMuc_metalio47_firmware.bin",
-  "sha256": "18a8ac25bac620cec500dc1e1458839ec6c4e67a25bcb42048b018f5f3c6cf22",
-  "notes": "1. Khắc phục lỗi đầu đọc USB nhấp nháy chờ kết nối & mất ~5 phút mới nhận ổ đĩa trên Windows: khóa xung CPU 320 MHz trong lúc bật USB MSC để DFS 40 MHz & MSPI cache freeze không làm đứt kết nối USB HS\n2. Bổ sung phản hồi chuẩn SCSI Windows 10/11 (MODE SENSE 10, REPORT LUNS, VERIFY 10, EVENT STATUS, SYNCHRONIZE CACHE 16), khoảng nghỉ SE0 khi chuyển cổng USB-C và xác thực đọc SD trước khi mở ổ đĩa\n3. Giảm bộ đệm MSC xuống 8 KiB đồng bộ 1:1 DMA SDMMC 64-byte, đưa buffer 512 B khỏi stack TinyUSB và chống rung trạng thái bằng vẽ cục bộ MODE_DU",
-  "size": 5232464
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.43/zMuc_metalio47_firmware.bin",
+  "sha256": "1c30d92177add0658c1378a93be4573254a76d6c0d562475a2aea7f855c924a8",
+  "notes": "1. Tối ưu & dọn gọn FW thu hồi vùng trống lớn trên ota_0: giữ nguyên 100% tính năng, giao diện, 116 icon, 100 huy hiệu và giọng Bé Mực cài sẵn (0 bước chép tay thẻ SD)\n2. Nén zlib-9 cho toàn bộ 116 icon (ui_icon_masks_zlib, tự giải nén 1 lần vào PSRAM) và gzip-9 cho trang nạp sách upload.html; gỡ bỏ module FreeType psnames không dùng\n3. Chuyển mặc định -Os (giữ -O2 cho đường dẫn nóng EPD/font/audio), tinh gọn cấu hình TLS client-only/Common CA/NimBLE và sửa lỗi cắt cụt sổ từ vocab.json >64 KiB",
+  "size": 4159408
 }
