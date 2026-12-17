@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.45",
+  "version": "0.8.46",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.45/zMuc_metalio47_firmware.bin",
-  "sha256": "10e6f7611d66f747ff8b4ca36fa1e620206341ccb1a4471a29ca8830c45ea662",
-  "notes": "1. Trình đọc Song ngữ 2 tầng (Xen kẽ, Rèm che chạm để mở, Chia đôi) + Dịch ngoại tuyến ZDC1 & AI BYOK kèm lưu cache .ztr và bấm '+ Lưu cả 3' vào Flashcard\n2. Word-Wise CEFR Offline (cefr_freq.bin ZCF1) tự động gạch chấm từ vựng vượt cấp (A2/B1/B2/C1) với tra nghĩa 1 chạm và nút lưu thẻ nhanh\n3. Nhại lại Shadowing A-B tốc độ mặc định 0.80x + Gương phát âm Mic GPIO45 thu-phát so sánh giọng đọc ngay trong Từ điển & Popup Đọc sách",
-  "size": 4227136
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.46/zMuc_metalio47_firmware.bin",
+  "sha256": "29bf24ecbad6bbfd9aad2cf6115f981eca77fb9f459e85ca2dec368e73fe56e0",
+  "notes": "1. Điều khiển giọng nói Offline TinyML INT8 (ZWW1 'Ê Mực' 4.8 KB + ZVC1 28 lệnh 17.8 KB tải động từ /sdcard/models vào PSRAM, 0 weights trong Flash)\n2. Mặc định Push-to-Talk 0 mW trên phím cứng AI; tùy chọn rảnh tay 'Ê Mực' chỉ bật khi cắm sạc & sáng màn (VAD 2 tầng + tự tắt sau 5 phút) kèm công tắc nhanh trên thanh kéo xuống\n3. HUD Lệnh giọng nói Lua-First 2 chiều (on_voice_hud + token voice_hud trên zTudio), mở sách lai Fuzzy không dấu & trang Giọng nói & Hiệu chuẩn Mic GPIO45",
+  "size": 4256000
 }
