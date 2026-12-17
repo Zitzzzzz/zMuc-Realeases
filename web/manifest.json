@@ -1,57 +1,57 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.41",
-  "debug_build": "zMuc OS v0.8.41",
+  "version": "0.8.42",
+  "debug_build": "zMuc OS v0.8.42",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. Tích hợp Phương án A Kết nối cáp USB Windows (Mass Storage USB-OTG ESP32-S31 + Quick Menu 4x2 + Kệ sách/Nạp sách + Cài đặt Kết nối USB PC)\n2. Popup nhắc thông minh khi cắm cáp vào máy tính (on_usb_popup đồng bộ Lua-first 4 tầng với zTudio) + lựa chọn Hỏi mỗi lần / Tự mở ổ đĩa / Chỉ sạc\n3. Bảo vệ an toàn thẻ nhớ SD & người dùng: bounce buffer DMA RAM nội, giải phóng âm thanh/sách/từ điển/Lua trước khi gắn USB, nhận diện Windows Eject & rút cáp VBUS tự trở về Kệ sách",
+  "notes": "1. Khắc phục lỗi đầu đọc USB nhấp nháy chờ kết nối & mất ~5 phút mới nhận ổ đĩa trên Windows: khóa xung CPU 320 MHz trong lúc bật USB MSC để DFS 40 MHz & MSPI cache freeze không làm đứt kết nối USB HS\n2. Bổ sung phản hồi chuẩn SCSI Windows 10/11 (MODE SENSE 10, REPORT LUNS, VERIFY 10, EVENT STATUS, SYNCHRONIZE CACHE 16), khoảng nghỉ SE0 khi chuyển cổng USB-C và xác thực đọc SD trước khi mở ổ đĩa\n3. Giảm bộ đệm MSC xuống 8 KiB đồng bộ 1:1 DMA SDMMC 64-byte, đưa buffer 512 B khỏi stack TinyUSB và chống rung trạng thái bằng vẽ cục bộ MODE_DU",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.41/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.42/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 5239104,
-      "sha256": "33bff4b56b204d06cda4341db7edbb7fd1eecd21613b3dc5d8d74d1374f1b577"
+      "size": 5232464,
+      "sha256": "18a8ac25bac620cec500dc1e1458839ec6c4e67a25bcb42048b018f5f3c6cf22"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.41/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.42/zMuc_metalio47_full.bin",
       "offset": "0x0",
       "size": 16449536,
-      "sha256": "c0c5b6f019a4c883717f6976ff9742ae44a6678a3b85471a10dd6b3a31b05ed8"
+      "sha256": "b5a0900a984894e6bfbe91e2a5bc86327be074c0f9a9f3ffec079024204e86d2"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.41/bootloader.bin",
+      "path": "/releases/v0.8.42/bootloader.bin",
       "offset": "0x2000",
       "size": 22448,
       "sha256": "f001e91c7c11823507a0e8049a33abbb7f2d966b4554099ef7b366dcdbb3532e"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.41/partitions.bin",
+      "path": "/releases/v0.8.42/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.41/ota_data_initial.bin",
+      "path": "/releases/v0.8.42/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
     },
     "storage": {
       "file": "storage.bin",
-      "path": "/releases/v0.8.41/storage.bin",
+      "path": "/releases/v0.8.42/storage.bin",
       "offset": "0xA10000",
       "size": 5898240,
-      "sha256": "2b47cf6b594d6dceda808e38d16bdf5de65e529d87e8817b209f0174781f882c"
+      "sha256": "f372effdf97978cf91456056dfb66250d592d073d59edfcdbbfaf2af17cd78a3"
     }
   }
 }
