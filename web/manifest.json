@@ -1,57 +1,57 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.39",
-  "debug_build": "zMuc OS v0.8.39",
+  "version": "0.8.40",
+  "debug_build": "zMuc OS v0.8.40",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. Cập nhật logo thương hiệu chính thức zMực (vector chữ Z sách mở + M Ự C) đồng nhất trên Firmware, Khởi động, Huy hiệu, Máy ảo và Hệ thống Web (Flasher, Sim, zTore, Xưởng Mực, Truyền sách Wi-Fi)\n2. Thiết kế lại màn hình Khởi động theo chuẩn Tĩnh Ấn Bàn Đọc: logo zMực tinh gọn + hàng 5 chấm tiến trình\n3. Thiết kế lại màn hình chờ mặc định (I · Bàn Đọc) theo bố cục flat-lay nghệ thuật: bìa nổi 3D sách đang đọc, các sách trong kệ sắp đặt hữu cơ, lời chào chủ máy + lịch ngày Âm/Dương, chữ ký trạng thái, dải 4 sắc xám E-Ink & thẻ đang đọc",
+  "notes": "1. Gỡ bỏ hoàn toàn Plan C Studio, Google TTS và stream TTS online, giữ thuần VTTS/zTTS ngoại tuyến + AI + tải gói giọng VTTS giúp tối ưu Flash OTA và pin\n2. Nâng cấp trình Sách nói theo chuẩn Z-Truyen: 4 chế độ (Bìa, Chill 5 mood & quote, Danh sách hàng đợi/đã lưu JSON, Góc Lofi & mixer nhạc nền BGM)\n3. Tích hợp trình duyệt & stream trực tiếp MP3/WAV HTTP Range 206 từ Google Drive ngay trong Sách nói và Z-Truyen",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.39/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.40/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 5220704,
-      "sha256": "9aeb15c1e2c9b738639df470b0a1db5911a76e680c264ac17bfb603826457d0f"
+      "size": 5228784,
+      "sha256": "035b05b1e934d2b663d709d2fae04c65e73521250c612848a560359080ada69b"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.39/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.40/zMuc_metalio47_full.bin",
       "offset": "0x0",
       "size": 16449536,
-      "sha256": "a9d0f0dac65c4df5d9a7d5eb56b62d0f74750abec3e1615ed7f7dc9bf814332b"
+      "sha256": "dab3d4583a874affaaee77610b429049076201a5d961561544b2a01827013c39"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.39/bootloader.bin",
+      "path": "/releases/v0.8.40/bootloader.bin",
       "offset": "0x2000",
       "size": 22448,
       "sha256": "f001e91c7c11823507a0e8049a33abbb7f2d966b4554099ef7b366dcdbb3532e"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.39/partitions.bin",
+      "path": "/releases/v0.8.40/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.39/ota_data_initial.bin",
+      "path": "/releases/v0.8.40/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
     },
     "storage": {
       "file": "storage.bin",
-      "path": "/releases/v0.8.39/storage.bin",
+      "path": "/releases/v0.8.40/storage.bin",
       "offset": "0xA10000",
       "size": 5898240,
-      "sha256": "0c3ebe9b9f7427f2e882d983bb6873e0ffc5aca20486b2ec3f09a4649c464626"
+      "sha256": "4a76c5b05bd510019f325200f67d3a80750cc693dee3c1dd2ff8ad9419d6795a"
     }
   }
 }
