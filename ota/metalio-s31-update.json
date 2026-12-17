@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.40",
+  "version": "0.8.41",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.40/zMuc_metalio47_firmware.bin",
-  "sha256": "035b05b1e934d2b663d709d2fae04c65e73521250c612848a560359080ada69b",
-  "notes": "1. Gỡ bỏ hoàn toàn Plan C Studio, Google TTS và stream TTS online, giữ thuần VTTS/zTTS ngoại tuyến + AI + tải gói giọng VTTS giúp tối ưu Flash OTA và pin\n2. Nâng cấp trình Sách nói theo chuẩn Z-Truyen: 4 chế độ (Bìa, Chill 5 mood & quote, Danh sách hàng đợi/đã lưu JSON, Góc Lofi & mixer nhạc nền BGM)\n3. Tích hợp trình duyệt & stream trực tiếp MP3/WAV HTTP Range 206 từ Google Drive ngay trong Sách nói và Z-Truyen",
-  "size": 5228784
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.41/zMuc_metalio47_firmware.bin",
+  "sha256": "33bff4b56b204d06cda4341db7edbb7fd1eecd21613b3dc5d8d74d1374f1b577",
+  "notes": "1. Tích hợp Phương án A Kết nối cáp USB Windows (Mass Storage USB-OTG ESP32-S31 + Quick Menu 4x2 + Kệ sách/Nạp sách + Cài đặt Kết nối USB PC)\n2. Popup nhắc thông minh khi cắm cáp vào máy tính (on_usb_popup đồng bộ Lua-first 4 tầng với zTudio) + lựa chọn Hỏi mỗi lần / Tự mở ổ đĩa / Chỉ sạc\n3. Bảo vệ an toàn thẻ nhớ SD & người dùng: bounce buffer DMA RAM nội, giải phóng âm thanh/sách/từ điển/Lua trước khi gắn USB, nhận diện Windows Eject & rút cáp VBUS tự trở về Kệ sách",
+  "size": 5239104
 }
