@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.47",
+  "version": "0.8.48",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.47/zMuc_metalio47_firmware.bin",
-  "sha256": "8a0f2b136b44d0a397f644dcab0f1dd68fc2dad7fff538be6597ce3d8725b643",
-  "notes": "1. Định dạng giọng đọc độc quyền .ztts v1 (Ed25519 + AES-256-CTR DMA, hỗ trợ Fleet zMuc & khóa eFuse thiết bị, tương thích ngược .vtts)\n2. Bảo mật Kho giọng nói zTore bằng chữ ký HMAC-SHA256 kèm timestamp ±300s và giới hạn 5 lượt/giờ/thiết bị\n3. Tự động chuyển giọng Song ngữ Anh–Việt theo từng cụm từ (kèm công tắc & huy hiệu [zTTS] trên Settings, Trình phát TTS và hook Lua on_tts_dock)",
-  "size": 4269296
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.48/zMuc_metalio47_firmware.bin",
+  "sha256": "49e90db52f26aabcae2d88ee7992814d160e3eb96144f784c7737b0230ac85c7",
+  "notes": "1. Xưởng giọng nói & Voice Clone Mixer trên zTudio: nghe thử an toàn <=5 giây và xuất gói giọng .ztts v1 khóa theo từng Device ID qua mã 6 số dùng 1 lần (TTL 30 phút)\n2. Mục Giới thiệu & Đồng hành (Cài đặt -> Hệ thống) với Feedback First và mã QR Nuôi máy chủ zMuc (VietQR tự nguyện, chỉ dựng QR khi chạm)\n3. Chính sách Zero-Nagging: 0 làm phiền trong 30 ngày / <3h đọc đầu tiên, thông điệp tri ân một lần sau cột mốc đọc sách thực tế",
+  "size": 4282416
 }
