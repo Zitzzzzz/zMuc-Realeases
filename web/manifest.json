@@ -1,57 +1,57 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.46",
-  "debug_build": "zMuc OS v0.8.46",
+  "version": "0.8.47",
+  "debug_build": "zMuc OS v0.8.47",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. Điều khiển giọng nói Offline TinyML INT8 (ZWW1 'Ê Mực' 4.8 KB + ZVC1 28 lệnh 17.8 KB tải động từ /sdcard/models vào PSRAM, 0 weights trong Flash)\n2. Mặc định Push-to-Talk 0 mW trên phím cứng AI; tùy chọn rảnh tay 'Ê Mực' chỉ bật khi cắm sạc & sáng màn (VAD 2 tầng + tự tắt sau 5 phút) kèm công tắc nhanh trên thanh kéo xuống\n3. HUD Lệnh giọng nói Lua-First 2 chiều (on_voice_hud + token voice_hud trên zTudio), mở sách lai Fuzzy không dấu & trang Giọng nói & Hiệu chuẩn Mic GPIO45",
+  "notes": "1. Định dạng giọng đọc độc quyền .ztts v1 (Ed25519 + AES-256-CTR DMA, hỗ trợ Fleet zMuc & khóa eFuse thiết bị, tương thích ngược .vtts)\n2. Bảo mật Kho giọng nói zTore bằng chữ ký HMAC-SHA256 kèm timestamp ±300s và giới hạn 5 lượt/giờ/thiết bị\n3. Tự động chuyển giọng Song ngữ Anh–Việt theo từng cụm từ (kèm công tắc & huy hiệu [zTTS] trên Settings, Trình phát TTS và hook Lua on_tts_dock)",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.46/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.47/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 4256000,
-      "sha256": "29bf24ecbad6bbfd9aad2cf6115f981eca77fb9f459e85ca2dec368e73fe56e0"
+      "size": 4269296,
+      "sha256": "8a0f2b136b44d0a397f644dcab0f1dd68fc2dad7fff538be6597ce3d8725b643"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.46/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.47/zMuc_metalio47_full.bin",
       "offset": "0x0",
       "size": 16449536,
-      "sha256": "185e6c6cf1298903b5d69a9bff6e53950bb10b21948b16234006f55f04dfa8c8"
+      "sha256": "a7b02daba746e033fa22f1347e60a04c97d02555f75f273362af0c246919f271"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.46/bootloader.bin",
+      "path": "/releases/v0.8.47/bootloader.bin",
       "offset": "0x2000",
       "size": 20976,
       "sha256": "996ab8d8963276ba433059d7282d852cfd3d71efbce216f3007476c8581b9156"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.46/partitions.bin",
+      "path": "/releases/v0.8.47/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.46/ota_data_initial.bin",
+      "path": "/releases/v0.8.47/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
     },
     "storage": {
       "file": "storage.bin",
-      "path": "/releases/v0.8.46/storage.bin",
+      "path": "/releases/v0.8.47/storage.bin",
       "offset": "0xA10000",
       "size": 5898240,
-      "sha256": "5422ec23c06cdfc152d6334eac0a72aa7641073b50cb1b88f6c104e3d819b3c6"
+      "sha256": "68c6b4c793cf831e3a279b82f5aa0baf865d132aff400860871ddc6e7054b7b9"
     }
   }
 }
