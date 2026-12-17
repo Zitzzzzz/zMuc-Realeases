@@ -1,57 +1,57 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.43",
-  "debug_build": "zMuc OS v0.8.43",
+  "version": "0.8.44",
+  "debug_build": "zMuc OS v0.8.44",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. Tối ưu & dọn gọn FW thu hồi vùng trống lớn trên ota_0: giữ nguyên 100% tính năng, giao diện, 116 icon, 100 huy hiệu và giọng Bé Mực cài sẵn (0 bước chép tay thẻ SD)\n2. Nén zlib-9 cho toàn bộ 116 icon (ui_icon_masks_zlib, tự giải nén 1 lần vào PSRAM) và gzip-9 cho trang nạp sách upload.html; gỡ bỏ module FreeType psnames không dùng\n3. Chuyển mặc định -Os (giữ -O2 cho đường dẫn nóng EPD/font/audio), tinh gọn cấu hình TLS client-only/Common CA/NimBLE và sửa lỗi cắt cụt sổ từ vocab.json >64 KiB",
+  "notes": "1. Ứng dụng Từ điển & Thẻ từ SM-2 chuyên sâu (4 tab: Tra đa từ điển <2ms, Ôn thẻ MODE_DU lật nhanh & Về trang sách gốc, Nghe thụ động tắt màn hình tiết kiệm pin, Thống kê 7 ngày + Bộ thẻ .zdeck/.tsv & Xuất Anki TSV)\n2. Lớp phủ Tra từ nhanh toàn cục (ui_dict_overlay) từ Menu Lệch Trái hỗ trợ đầy đủ token giao diện zTudio\n3. Màn hình chờ VII · Từ Vựng (thẻ SM-2 theo giờ, hook Lua on_standby_vocab, xuất 10 ảnh BMP 684x1216 vào /sdcard/standby) & Trình tạo .zdeck trên zTudio",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.43/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.44/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 4159408,
-      "sha256": "1c30d92177add0658c1378a93be4573254a76d6c0d562475a2aea7f855c924a8"
+      "size": 4198832,
+      "sha256": "93c5930f0f61ce1b681ed5f17bc1a8159a8e2cd756cf1c22871b24713b3cc5c2"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.43/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.44/zMuc_metalio47_full.bin",
       "offset": "0x0",
       "size": 16449536,
-      "sha256": "8568c3007eea4266d9343de891704761aecb31ec520737c094ac2c6fc2cac3d5"
+      "sha256": "4a448a3f6464c80c7b827c23f8d5fc24038a5b71ffb18120c4177c88417f2ca7"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.43/bootloader.bin",
+      "path": "/releases/v0.8.44/bootloader.bin",
       "offset": "0x2000",
       "size": 20976,
       "sha256": "996ab8d8963276ba433059d7282d852cfd3d71efbce216f3007476c8581b9156"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.43/partitions.bin",
+      "path": "/releases/v0.8.44/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.43/ota_data_initial.bin",
+      "path": "/releases/v0.8.44/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
     },
     "storage": {
       "file": "storage.bin",
-      "path": "/releases/v0.8.43/storage.bin",
+      "path": "/releases/v0.8.44/storage.bin",
       "offset": "0xA10000",
       "size": 5898240,
-      "sha256": "81c5ab5fbd01804e490b758e538c60c88847a74324f9727295ea8481293b784d"
+      "sha256": "2fde6fad5493038690e1c74a4adbb6a551e25d69b53b81292b585d91cba6eac5"
     }
   }
 }
