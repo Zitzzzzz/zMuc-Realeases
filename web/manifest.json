@@ -1,57 +1,57 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.48",
-  "debug_build": "zMuc OS v0.8.48",
+  "version": "0.8.49",
+  "debug_build": "zMuc OS v0.8.49",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. Xưởng giọng nói & Voice Clone Mixer trên zTudio: nghe thử an toàn <=5 giây và xuất gói giọng .ztts v1 khóa theo từng Device ID qua mã 6 số dùng 1 lần (TTL 30 phút)\n2. Mục Giới thiệu & Đồng hành (Cài đặt -> Hệ thống) với Feedback First và mã QR Nuôi máy chủ zMuc (VietQR tự nguyện, chỉ dựng QR khi chạm)\n3. Chính sách Zero-Nagging: 0 làm phiền trong 30 ngày / <3h đọc đầu tiên, thông điệp tri ân một lần sau cột mốc đọc sách thực tế",
+  "notes": "1. Kho Từ điển & Model giọng nói offline tải trực tiếp từ web/Chợ về /sdcard/dicts & /sdcard/models (biên dịch .zdict từ StarDict qua zTudio Dict Builder)\n2. Tinh gọn Chợ & Đã có: thêm droplist phân loại addon, ẩn chủ đề mặc định (Mực/Nổi/Lặng) và gói giọng/nhạc/phông/hình nền, hỗ trợ vuốt ngang vùng giữa lật trang tách biệt hoàn toàn với vuốt cạnh\n3. Trình quản lý tệp hoàn chỉnh (ẩn/hiện file ẩn, tạo thư mục, sao chép/cắt/dán, đổi tên, giải nén ZIP an toàn, trình xem Chữ/Hex vạn năng, Gửi & Nhận tệp QR trực tiếp từng thư mục, phím tắt trên Ngăn kéo nhanh & Cài đặt)",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.48/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.49/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 4282416,
-      "sha256": "49e90db52f26aabcae2d88ee7992814d160e3eb96144f784c7737b0230ac85c7"
+      "size": 4302192,
+      "sha256": "76dd3cb79f9c24611e47fdba6d63f152e01fb83e331e3d13b4bcebb72320f680"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.48/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.49/zMuc_metalio47_full.bin",
       "offset": "0x0",
       "size": 16449536,
-      "sha256": "20e97ba802e3429d27d62758db910fd48439ac0086eb623e3c791037f2529fdb"
+      "sha256": "31cb1cf64b77f54b07636d50c800d0eb0541002d980cf667d3d062c330783465"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.48/bootloader.bin",
+      "path": "/releases/v0.8.49/bootloader.bin",
       "offset": "0x2000",
       "size": 20976,
       "sha256": "996ab8d8963276ba433059d7282d852cfd3d71efbce216f3007476c8581b9156"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.48/partitions.bin",
+      "path": "/releases/v0.8.49/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.48/ota_data_initial.bin",
+      "path": "/releases/v0.8.49/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
     },
     "storage": {
       "file": "storage.bin",
-      "path": "/releases/v0.8.48/storage.bin",
+      "path": "/releases/v0.8.49/storage.bin",
       "offset": "0xA10000",
       "size": 5898240,
-      "sha256": "1bb6d9bdbbcc0ca92efc3f1f97c86b799c132997d0679d1d18df1c406547557d"
+      "sha256": "40fe59aa48511a3e87845067f1239926686a756de1a4b9826755b33b69960be4"
     }
   }
 }
