@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.49",
+  "version": "0.8.50",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.49/zMuc_metalio47_firmware.bin",
-  "sha256": "76dd3cb79f9c24611e47fdba6d63f152e01fb83e331e3d13b4bcebb72320f680",
-  "notes": "1. Kho Từ điển & Model giọng nói offline tải trực tiếp từ web/Chợ về /sdcard/dicts & /sdcard/models (biên dịch .zdict từ StarDict qua zTudio Dict Builder)\n2. Tinh gọn Chợ & Đã có: thêm droplist phân loại addon, ẩn chủ đề mặc định (Mực/Nổi/Lặng) và gói giọng/nhạc/phông/hình nền, hỗ trợ vuốt ngang vùng giữa lật trang tách biệt hoàn toàn với vuốt cạnh\n3. Trình quản lý tệp hoàn chỉnh (ẩn/hiện file ẩn, tạo thư mục, sao chép/cắt/dán, đổi tên, giải nén ZIP an toàn, trình xem Chữ/Hex vạn năng, Gửi & Nhận tệp QR trực tiếp từng thư mục, phím tắt trên Ngăn kéo nhanh & Cài đặt)",
-  "size": 4302192
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.50/zMuc_metalio47_firmware.bin",
+  "sha256": "c0d1f66bc72e6989a9bec3ce729bcd758ac699159fa834a84d9fe81045932b18",
+  "notes": "1. Làm mới Không gian Mực: thiết kế lại Chi tiết tin (\"Sách của [tên]\"), nút Tim kèm số và nút Lưu gọn nhẹ chỉ còn icon, hiện bình luận mới nhất ngay ngoài kèm nút ••• mở trọn bộ phân trang và thả tim bình luận\n2. Gửi bài và bình luận trực tiếp ngay khi nhấn Gửi; bổ sung tab Bạn xem lại tin của mình; thay bộ lọc chủ đề bằng droplist chọn nhanh\n3. Thiết lập tên gửi nhẹ nhàng (tên chủ máy, 10 tên ngẫu nhiên xoay vòng, nút ẩn tên) kèm chọn huy hiệu kho báu làm avatar (hoặc vòng tròn chữ cái đầu) và đồng bộ độ đậm mực đều khắp các màn hình",
+  "size": 4312240
 }
