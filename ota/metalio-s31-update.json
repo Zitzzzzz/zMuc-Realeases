@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.50",
+  "version": "0.8.51",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.50/zMuc_metalio47_firmware.bin",
-  "sha256": "c0d1f66bc72e6989a9bec3ce729bcd758ac699159fa834a84d9fe81045932b18",
-  "notes": "1. Làm mới Không gian Mực: thiết kế lại Chi tiết tin (\"Sách của [tên]\"), nút Tim kèm số và nút Lưu gọn nhẹ chỉ còn icon, hiện bình luận mới nhất ngay ngoài kèm nút ••• mở trọn bộ phân trang và thả tim bình luận\n2. Gửi bài và bình luận trực tiếp ngay khi nhấn Gửi; bổ sung tab Bạn xem lại tin của mình; thay bộ lọc chủ đề bằng droplist chọn nhanh\n3. Thiết lập tên gửi nhẹ nhàng (tên chủ máy, 10 tên ngẫu nhiên xoay vòng, nút ẩn tên) kèm chọn huy hiệu kho báu làm avatar (hoặc vòng tròn chữ cái đầu) và đồng bộ độ đậm mực đều khắp các màn hình",
-  "size": 4312240
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.51/zMuc_metalio47_firmware.bin",
+  "sha256": "e726946d431da8961b5fd9d58448f27e2b602a207f1ae9fbcaa31ff63c0ee897",
+  "notes": "1. Không gian Mực: nâng cấp định danh máy khi gửi bài/bình luận để bảo vệ cộng đồng\n2. Giọng đọc & Chợ Mực: khôi phục gắn kết kho giọng mặc định (Bé Mực) ngay khi khởi động; nhấn \"Tải giọng đọc\" nay mở riêng trang tải giọng trên Chợ Mực (giữ Chợ chính gọn gàng không lẫn giọng/phông)\n3. Từ điển trong sách: sửa lỗi không tra được từ ngắn, cụm từ và tiếng Việt; tự bỏ dòng lặp đầu mục từ điển; khi chưa thấy từ luôn hiện nút \"Hỏi AI\" và bỏ các nhãn kỹ thuật \"Tầng 1/2\"\n4. Thẻ từ & Màn chờ: thêm hướng dẫn học thẻ từ 4 trang ngay trong ứng dụng (lặp lại ngắt quãng dễ hiểu), thiết kế lại thẻ từ màn chờ theo phong cách sách nghệ thuật và tự đổi ngẫu nhiên 1 thẻ mỗi khi ngủ hoặc tắt máy (có nút bật/tắt trong Cài đặt Màn chờ)",
+  "size": 4321408
 }
