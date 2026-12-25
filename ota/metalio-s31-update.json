@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.51",
+  "version": "0.8.52",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.51/zMuc_metalio47_firmware.bin",
-  "sha256": "e726946d431da8961b5fd9d58448f27e2b602a207f1ae9fbcaa31ff63c0ee897",
-  "notes": "1. Không gian Mực: nâng cấp định danh máy khi gửi bài/bình luận để bảo vệ cộng đồng\n2. Giọng đọc & Chợ Mực: khôi phục gắn kết kho giọng mặc định (Bé Mực) ngay khi khởi động; nhấn \"Tải giọng đọc\" nay mở riêng trang tải giọng trên Chợ Mực (giữ Chợ chính gọn gàng không lẫn giọng/phông)\n3. Từ điển trong sách: sửa lỗi không tra được từ ngắn, cụm từ và tiếng Việt; tự bỏ dòng lặp đầu mục từ điển; khi chưa thấy từ luôn hiện nút \"Hỏi AI\" và bỏ các nhãn kỹ thuật \"Tầng 1/2\"\n4. Thẻ từ & Màn chờ: thêm hướng dẫn học thẻ từ 4 trang ngay trong ứng dụng (lặp lại ngắt quãng dễ hiểu), thiết kế lại thẻ từ màn chờ theo phong cách sách nghệ thuật và tự đổi ngẫu nhiên 1 thẻ mỗi khi ngủ hoặc tắt máy (có nút bật/tắt trong Cài đặt Màn chờ)",
-  "size": 4321408
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.52/zMuc_metalio47_firmware.bin",
+  "sha256": "99a8962b745846f5447eaea6a83a7959121b5f6b8eb061fdc083d4e59eea6e82",
+  "notes": "1. Nổi · Mèo Mực: bàn đọc với mèo đọc sách, bìa sách, phím nổi và thống kê.\n2. Lặng · Bến sương: đồng hồ lớn, tranh khắc sông núi, kệ dạng danh sách và đường chỉ giữ trang.\n3. Đồng bộ màn chờ mặc định, thanh điều hướng, bàn phím và các bảng điều khiển. Chọn tại Thiết lập → Bạn và sách → Giao diện.",
+  "size": 4443520
 }
