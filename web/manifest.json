@@ -1,57 +1,57 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.54",
-  "debug_build": "zMuc OS v0.8.54",
+  "version": "0.8.55",
+  "debug_build": "zMuc OS v0.8.55",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. Thêm màn hình chờ động VIII · Một ngày đọc sách (R2): 4 tư thế sách, 3 bố cục plate, 5 mốc ánh sáng theo giờ, bìa thật & lời chào tiếng Việt đủ dấu.\n2. Bảo vệ quyền riêng tư: tùy chọn hiện chữ trang đang đọc (mở ngửa) mặc định tắt, khóa khi bật PIN/RTL/dọc/ảnh/song ngữ và không lưu cache SD.\n3. Tự động quay về Hồn Tĩnh gốc khi chưa chép gói reading_day_r2.zrd2 hoặc thư viện trống.",
+  "notes": "1. Đưa gói tài nguyên VIII · Một ngày đọc sách (R2) lên Chợ và thêm nút Tải gói trực tiếp trong Thiết lập Màn hình chờ.\n2. Tự động tắt thẻ từ ngẫu nhiên ghi đè khi chủ động chọn màn hình chờ VIII.\n3. Sửa lỗi không về được Trang chủ mặc định khi nhấn lại theme gốc (Mực / Nổi / Lặng) và bổ sung công tắc Đồng bộ icon thanh dock ở mọi giao diện.",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.54/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.55/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 4717808,
-      "sha256": "cc232b2a1284b43d9654f2e387d3ae695fdb61019278bf788a5aae2d6103525d"
+      "size": 4721376,
+      "sha256": "5ce9e716cfd2043f33c455b3c02b8df80265446c5fe1382deb45a9cecfd8b0f4"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.54/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.55/zMuc_metalio47_full.bin",
       "offset": "0x0",
       "size": 16449536,
-      "sha256": "8fd56cf54a5bbf898f15f6960ad3d89f55387a2c6091da74f7e1d9dd58ea7b71"
+      "sha256": "c5d5e4fc66f9b007fff1333ca7db00abda4af8bcfa0bdbaefa960e37503e1610"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.54/bootloader.bin",
+      "path": "/releases/v0.8.55/bootloader.bin",
       "offset": "0x2000",
       "size": 20976,
       "sha256": "996ab8d8963276ba433059d7282d852cfd3d71efbce216f3007476c8581b9156"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.54/partitions.bin",
+      "path": "/releases/v0.8.55/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.54/ota_data_initial.bin",
+      "path": "/releases/v0.8.55/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
     },
     "storage": {
       "file": "storage.bin",
-      "path": "/releases/v0.8.54/storage.bin",
+      "path": "/releases/v0.8.55/storage.bin",
       "offset": "0xA10000",
       "size": 5898240,
-      "sha256": "5375652d5484545a4f43d7c7b755e2a3aaac4cba09787536a7e4a86b2d314bca"
+      "sha256": "df49e063815c89f971e51df72d0c8697e03f8b3c4e007c8d42d69f347493e02d"
     }
   }
 }
