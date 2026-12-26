@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.54",
+  "version": "0.8.55",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.54/zMuc_metalio47_firmware.bin",
-  "sha256": "cc232b2a1284b43d9654f2e387d3ae695fdb61019278bf788a5aae2d6103525d",
-  "notes": "1. Thêm màn hình chờ động VIII · Một ngày đọc sách (R2): 4 tư thế sách, 3 bố cục plate, 5 mốc ánh sáng theo giờ, bìa thật & lời chào tiếng Việt đủ dấu.\n2. Bảo vệ quyền riêng tư: tùy chọn hiện chữ trang đang đọc (mở ngửa) mặc định tắt, khóa khi bật PIN/RTL/dọc/ảnh/song ngữ và không lưu cache SD.\n3. Tự động quay về Hồn Tĩnh gốc khi chưa chép gói reading_day_r2.zrd2 hoặc thư viện trống.",
-  "size": 4717808
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.55/zMuc_metalio47_firmware.bin",
+  "sha256": "5ce9e716cfd2043f33c455b3c02b8df80265446c5fe1382deb45a9cecfd8b0f4",
+  "notes": "1. Đưa gói tài nguyên VIII · Một ngày đọc sách (R2) lên Chợ và thêm nút Tải gói trực tiếp trong Thiết lập Màn hình chờ.\n2. Tự động tắt thẻ từ ngẫu nhiên ghi đè khi chủ động chọn màn hình chờ VIII.\n3. Sửa lỗi không về được Trang chủ mặc định khi nhấn lại theme gốc (Mực / Nổi / Lặng) và bổ sung công tắc Đồng bộ icon thanh dock ở mọi giao diện.",
+  "size": 4721376
 }
