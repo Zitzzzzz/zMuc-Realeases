@@ -1,57 +1,57 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.52",
-  "debug_build": "zMuc OS v0.8.52",
+  "version": "0.8.53",
+  "debug_build": "zMuc OS v0.8.53",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. Nổi · Mèo Mực: bàn đọc với mèo đọc sách, bìa sách, phím nổi và thống kê.\n2. Lặng · Bến sương: đồng hồ lớn, tranh khắc sông núi, kệ dạng danh sách và đường chỉ giữ trang.\n3. Đồng bộ màn chờ mặc định, thanh điều hướng, bàn phím và các bảng điều khiển. Chọn tại Thiết lập → Bạn và sách → Giao diện.",
+  "notes": "1. Nổi và Lặng có bố cục mới cho Kệ sách, Không gian Mực, Chợ Màu và Thiết lập.\n2. Cập nhật màn khóa, Lối tắt, Thao tác nhanh, Mục lục và bảng Dàn trang.\n3. Sửa hiển thị tên EPUB, vùng chạm, tranh nền và biểu tượng.",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.52/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.53/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 4443520,
-      "sha256": "99a8962b745846f5447eaea6a83a7959121b5f6b8eb061fdc083d4e59eea6e82"
+      "size": 4704256,
+      "sha256": "ce74f5712441c9e82e62384f70dae86c77dcda161c5356d0dbcc3898a2d3dd42"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.52/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.53/zMuc_metalio47_full.bin",
       "offset": "0x0",
       "size": 16449536,
-      "sha256": "198c2dc05c56e979a00e74c78a63e39bb8dad9c0fc3695c6a55fb32de2312272"
+      "sha256": "ae25f36d809807a7d1c96227060de4ccce4ba6c3964de5b0e231fe718e3680e4"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.52/bootloader.bin",
+      "path": "/releases/v0.8.53/bootloader.bin",
       "offset": "0x2000",
       "size": 20976,
       "sha256": "996ab8d8963276ba433059d7282d852cfd3d71efbce216f3007476c8581b9156"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.52/partitions.bin",
+      "path": "/releases/v0.8.53/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.52/ota_data_initial.bin",
+      "path": "/releases/v0.8.53/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
     },
     "storage": {
       "file": "storage.bin",
-      "path": "/releases/v0.8.52/storage.bin",
+      "path": "/releases/v0.8.53/storage.bin",
       "offset": "0xA10000",
       "size": 5898240,
-      "sha256": "b87ee3a90ea8478e819a9e5141f47deaa77a1c07c9d139f637038f97d956e85b"
+      "sha256": "7610e5c157e2de31c8fe9ee0152853d8942c9fcb04aa981743d32f9c9c37a802"
     }
   }
 }
