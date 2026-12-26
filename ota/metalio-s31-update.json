@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.53",
+  "version": "0.8.54",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.53/zMuc_metalio47_firmware.bin",
-  "sha256": "ce74f5712441c9e82e62384f70dae86c77dcda161c5356d0dbcc3898a2d3dd42",
-  "notes": "1. Nổi và Lặng có bố cục mới cho Kệ sách, Không gian Mực, Chợ Màu và Thiết lập.\n2. Cập nhật màn khóa, Lối tắt, Thao tác nhanh, Mục lục và bảng Dàn trang.\n3. Sửa hiển thị tên EPUB, vùng chạm, tranh nền và biểu tượng.",
-  "size": 4704256
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.54/zMuc_metalio47_firmware.bin",
+  "sha256": "cc232b2a1284b43d9654f2e387d3ae695fdb61019278bf788a5aae2d6103525d",
+  "notes": "1. Thêm màn hình chờ động VIII · Một ngày đọc sách (R2): 4 tư thế sách, 3 bố cục plate, 5 mốc ánh sáng theo giờ, bìa thật & lời chào tiếng Việt đủ dấu.\n2. Bảo vệ quyền riêng tư: tùy chọn hiện chữ trang đang đọc (mở ngửa) mặc định tắt, khóa khi bật PIN/RTL/dọc/ảnh/song ngữ và không lưu cache SD.\n3. Tự động quay về Hồn Tĩnh gốc khi chưa chép gói reading_day_r2.zrd2 hoặc thư viện trống.",
+  "size": 4717808
 }
