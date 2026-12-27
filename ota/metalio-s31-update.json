@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.57",
+  "version": "0.8.58",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.57/zMuc_metalio47_firmware.bin",
-  "sha256": "122b411b079935e70748a4e2f616084fdeb816834d0b01c6c58231f873781faf",
-  "notes": "1. Thay thế màn chờ I · Bàn Đọc (slot 0) bằng I · Nhịp — sách mở 2.5D dựng trực tiếp trên máy (0 đọc SD, 0 Wi-Fi/AI, tràn khung 684×1216 đầy đủ không chừa dải trắng đáy).\n2. Góc mở hai bìa sách khớp chính xác cung ngắn kim giờ–phút theo giờ ngủ kèm 5 bó trang mềm và bóng đổ động 5 mốc ánh sáng (ban đêm có quầng đèn bàn, tự cân bằng trung tính khi mất RTC).\n3. Tối giản chữ: lời chào theo giờ & ngày tháng phía trên, trích dẫn nghiêng serif kèm tác giả phía dưới, tự nhường chỗ khi TTS phát, và vô hiệu hóa cache cũ qua NHIP_ART_REV.",
-  "size": 4734032
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.58/zMuc_metalio47_firmware.bin",
+  "sha256": "feb1a9b6de778b84c185c0a5c1ad3fc8965e054960880d7d238070bdada0a2ac",
+  "notes": "1. Nâng độ tương phản màn chờ I · Nhịp lên mức mực tối đa 15/15 cho sách (viền bìa, mép tờ, gáy), vạch đồng hồ, ngày dương/âm, lời chào, trích dẫn và ghi chú — chỉ có đổ bóng giữ thang xám 16 mức chuyển mượt.\n2. Nhúng font nghệ thuật Dancing Script (đủ 100% dấu tiếng Việt, Zero-SD) cỡ lớn ~60 px cho lời chào và tăng cỡ trích dẫn nghiêng serif Literata lên 32 px.\n3. Thêm cấu hình 'Nội dung màn chờ' dùng chung (7 biến bật/tắt: Lời chào, Ngày dương, Ngày âm, Trích dẫn, Ghi chú cá nhân, Sách & tiến độ, Vạch đồng hồ) và đồng bộ 4 tầng lên zTudio.",
+  "size": 4826592
 }
