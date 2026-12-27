@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.56",
+  "version": "0.8.57",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.56/zMuc_metalio47_firmware.bin",
-  "sha256": "5b72d0aaf95c85cb64e4087d32629b203b939ffec563f86fa94080967493edbc",
-  "notes": "1. Màn chờ VIII · Một ngày đọc sách: thêm hiệu ứng chuyển mờ dần ở chân ảnh và hiển thị lời chào theo giờ kèm tên chủ máy ở đáy.\n2. Sửa nhãn phụ Bạn và sách → Màn chờ hiển thị đúng kiểu đang chọn (I–VIII hoặc tên màn chờ tải từ Chợ) và gom toàn bộ giao diện/home/màn chờ tải về từ Chợ vào các mục tương ứng trong Bạn và sách.\n3. Thêm bộ đệm khung hình PSRAM cho Trang chủ & các tab chính cùng tối ưu waveform giúp chuyển tab nhanh và giảm chớp giật.",
-  "size": 4727968
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.57/zMuc_metalio47_firmware.bin",
+  "sha256": "122b411b079935e70748a4e2f616084fdeb816834d0b01c6c58231f873781faf",
+  "notes": "1. Thay thế màn chờ I · Bàn Đọc (slot 0) bằng I · Nhịp — sách mở 2.5D dựng trực tiếp trên máy (0 đọc SD, 0 Wi-Fi/AI, tràn khung 684×1216 đầy đủ không chừa dải trắng đáy).\n2. Góc mở hai bìa sách khớp chính xác cung ngắn kim giờ–phút theo giờ ngủ kèm 5 bó trang mềm và bóng đổ động 5 mốc ánh sáng (ban đêm có quầng đèn bàn, tự cân bằng trung tính khi mất RTC).\n3. Tối giản chữ: lời chào theo giờ & ngày tháng phía trên, trích dẫn nghiêng serif kèm tác giả phía dưới, tự nhường chỗ khi TTS phát, và vô hiệu hóa cache cũ qua NHIP_ART_REV.",
+  "size": 4734032
 }
