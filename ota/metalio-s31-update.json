@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.58",
+  "version": "0.8.59",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.58/zMuc_metalio47_firmware.bin",
-  "sha256": "feb1a9b6de778b84c185c0a5c1ad3fc8965e054960880d7d238070bdada0a2ac",
-  "notes": "1. Nâng độ tương phản màn chờ I · Nhịp lên mức mực tối đa 15/15 cho sách (viền bìa, mép tờ, gáy), vạch đồng hồ, ngày dương/âm, lời chào, trích dẫn và ghi chú — chỉ có đổ bóng giữ thang xám 16 mức chuyển mượt.\n2. Nhúng font nghệ thuật Dancing Script (đủ 100% dấu tiếng Việt, Zero-SD) cỡ lớn ~60 px cho lời chào và tăng cỡ trích dẫn nghiêng serif Literata lên 32 px.\n3. Thêm cấu hình 'Nội dung màn chờ' dùng chung (7 biến bật/tắt: Lời chào, Ngày dương, Ngày âm, Trích dẫn, Ghi chú cá nhân, Sách & tiến độ, Vạch đồng hồ) và đồng bộ 4 tầng lên zTudio.",
-  "size": 4826592
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.59/zMuc_metalio47_firmware.bin",
+  "sha256": "ffd7ab165b2e31c43e0821484af977ac5bbca90c21da0d520b9403349c4cddbe",
+  "notes": "1. Thiết kế lại tỉ lệ màn chờ I · Nhịp theo phong cách Sculpted Chiaroscuro (canvas-design + taste-skill): cân đối lại bố cục masthead/sách/footer và thêm đường hairline 56 px.\n2. Tăng chiều cao lời chào nghệ thuật Dancing Script lên ~82 px (giãn thoáng 14 px trên ngày tháng, đủ 100% dấu Việt).\n3. Sách có chiều sâu thang xám 16 mức rõ rệt: bìa vải xám slate có gờ vát sáng (không đen thui, Night Mode giữ đúng cực sáng tối), trang sách có sắc độ xám đậm dần về gáy, và bóng đổ rõ nét chuyển mềm vào nền.",
+  "size": 4828128
 }
