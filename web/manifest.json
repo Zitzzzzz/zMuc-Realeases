@@ -1,57 +1,57 @@
 {
   "schema": 1,
   "name": "zMuc OS",
-  "version": "0.8.57",
-  "debug_build": "zMuc OS v0.8.57",
+  "version": "0.8.58",
+  "debug_build": "zMuc OS v0.8.58",
   "project_name": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "chip": "ESP32-S31",
   "chip_id": 32,
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "notes": "1. Thay thế màn chờ I · Bàn Đọc (slot 0) bằng I · Nhịp — sách mở 2.5D dựng trực tiếp trên máy (0 đọc SD, 0 Wi-Fi/AI, tràn khung 684×1216 đầy đủ không chừa dải trắng đáy).\n2. Góc mở hai bìa sách khớp chính xác cung ngắn kim giờ–phút theo giờ ngủ kèm 5 bó trang mềm và bóng đổ động 5 mốc ánh sáng (ban đêm có quầng đèn bàn, tự cân bằng trung tính khi mất RTC).\n3. Tối giản chữ: lời chào theo giờ & ngày tháng phía trên, trích dẫn nghiêng serif kèm tác giả phía dưới, tự nhường chỗ khi TTS phát, và vô hiệu hóa cache cũ qua NHIP_ART_REV.",
+  "notes": "1. Nâng độ tương phản màn chờ I · Nhịp lên mức mực tối đa 15/15 cho sách (viền bìa, mép tờ, gáy), vạch đồng hồ, ngày dương/âm, lời chào, trích dẫn và ghi chú — chỉ có đổ bóng giữ thang xám 16 mức chuyển mượt.\n2. Nhúng font nghệ thuật Dancing Script (đủ 100% dấu tiếng Việt, Zero-SD) cỡ lớn ~60 px cho lời chào và tăng cỡ trích dẫn nghiêng serif Literata lên 32 px.\n3. Thêm cấu hình 'Nội dung màn chờ' dùng chung (7 biến bật/tắt: Lời chào, Ngày dương, Ngày âm, Trích dẫn, Ghi chú cá nhân, Sách & tiến độ, Vạch đồng hồ) và đồng bộ 4 tầng lên zTudio.",
   "artifacts": {
     "app": {
       "file": "zMuc_metalio47_firmware.bin",
-      "path": "/releases/v0.8.57/zMuc_metalio47_firmware.bin",
+      "path": "/releases/v0.8.58/zMuc_metalio47_firmware.bin",
       "offset": "0x10000",
-      "size": 4734032,
-      "sha256": "122b411b079935e70748a4e2f616084fdeb816834d0b01c6c58231f873781faf"
+      "size": 4826592,
+      "sha256": "feb1a9b6de778b84c185c0a5c1ad3fc8965e054960880d7d238070bdada0a2ac"
     },
     "full": {
       "file": "zMuc_metalio47_full.bin",
-      "path": "/releases/v0.8.57/zMuc_metalio47_full.bin",
+      "path": "/releases/v0.8.58/zMuc_metalio47_full.bin",
       "offset": "0x0",
       "size": 16449536,
-      "sha256": "62d924ce2aa9b168a7395fb5c28d05aaaebf99ab4c1014df884a6047225682fd"
+      "sha256": "f1bed9c292d4d43f8fb0d13a2650d56717cde22711f9f2330655b9c621723116"
     },
     "bootloader": {
       "file": "bootloader.bin",
-      "path": "/releases/v0.8.57/bootloader.bin",
+      "path": "/releases/v0.8.58/bootloader.bin",
       "offset": "0x2000",
       "size": 20976,
       "sha256": "fb1db90486b69f838cae0b0e05711afa958d59bf1954e692f041c790826299db"
     },
     "partitions": {
       "file": "partitions.bin",
-      "path": "/releases/v0.8.57/partitions.bin",
+      "path": "/releases/v0.8.58/partitions.bin",
       "offset": "0x8000",
       "size": 3072,
       "sha256": "5fb13c31d7bb5501fe7fbe00b34b12adfe1b304be8b3ce87f277efb613281ade"
     },
     "ota_data_initial": {
       "file": "ota_data_initial.bin",
-      "path": "/releases/v0.8.57/ota_data_initial.bin",
+      "path": "/releases/v0.8.58/ota_data_initial.bin",
       "offset": "0xD000",
       "size": 8192,
       "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
     },
     "storage": {
       "file": "storage.bin",
-      "path": "/releases/v0.8.57/storage.bin",
+      "path": "/releases/v0.8.58/storage.bin",
       "offset": "0xA10000",
       "size": 5898240,
-      "sha256": "a6762a8a95cfd585f1ad13167b585b86ebf2ed1863b1ff40c487fcc144e60253"
+      "sha256": "ee5aaab070123eb06ba360c9cc56d987212fac882b1b43884b5b739eeb119bd1"
     }
   }
 }
