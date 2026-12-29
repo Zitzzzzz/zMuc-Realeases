@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.8.59",
+  "version": "0.8.62",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.59/zMuc_metalio47_firmware.bin",
-  "sha256": "ffd7ab165b2e31c43e0821484af977ac5bbca90c21da0d520b9403349c4cddbe",
-  "notes": "1. Thiết kế lại tỉ lệ màn chờ I · Nhịp theo phong cách Sculpted Chiaroscuro (canvas-design + taste-skill): cân đối lại bố cục masthead/sách/footer và thêm đường hairline 56 px.\n2. Tăng chiều cao lời chào nghệ thuật Dancing Script lên ~82 px (giãn thoáng 14 px trên ngày tháng, đủ 100% dấu Việt).\n3. Sách có chiều sâu thang xám 16 mức rõ rệt: bìa vải xám slate có gờ vát sáng (không đen thui, Night Mode giữ đúng cực sáng tối), trang sách có sắc độ xám đậm dần về gáy, và bóng đổ rõ nét chuyển mềm vào nền.",
-  "size": 4828128
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.62/zMuc_metalio47_firmware.bin",
+  "sha256": "94b1c9124e39355e0b292b45efc4141b0d0abecf6b6ff26ba7066bf75cba3477",
+  "notes": "1. Bảo mật Pre-Release v0.8.62: SoftAP Wi-Fi Transfer bật WPA2-PSK + PIN phiên, chặn dot-dir/backup nhạy cảm; gỡ nạp .luac không chữ ký từ SD; bổ sung chống downgrade & xác nhận OTA trễ 12s sau boot ổn định (kèm hỗ trợ Ed25519).\n2. Sandbox & kết nối an toàn: watchdog Lua không nuốt bởi pcall, SSRF kiểm IP nhị phân + DNS, MCP fail-closed & kiểm đường dẫn audiobook, OPDS/KOSync/zHub/zAI/Ink Space tắt auto-redirect & kiểm HTTPS prod, khóa Web Sim LAN bằng token.\n3. Sửa lỗi bộ nhớ & parser: vá crash_note.c copy desc[64] + xóa magic mọi bản build; sửa tràn số 32-bit zDict/Reading Day, PDF re-entrancy/ObjStm//Length depth/Form cap, MOBI HUFFCDIC budget, PNG libpng limits & race app_comic; kẹp frame stack dưới 4 KB (max 3,168 B).\n4. Kế thừa trọn vẹn v0.8.61: mực mịn GL20/GL19/DU18, sửa dính đồng hồ Home, loa ngoài/BT BH1098G, thanh công cụ truyện tranh Tabler và bộ kiểm thử TinyML Suite 26.",
+  "size": 4970064
 }
