@@ -1,12 +1,14 @@
 {
   "schema": 1,
-  "version": "0.8.62",
+  "version": "0.8.68",
   "project": "zMuc_Metalio_S31",
   "board": "Metalio-EINK4-Plus-S31",
   "layout": "metalio-s31-dual-5m-v1",
   "minimum_base_version": "0.0.1",
-  "url": "https://zmuc.zit.io.vn/releases/v0.8.62/zMuc_metalio47_firmware.bin",
-  "sha256": "94b1c9124e39355e0b292b45efc4141b0d0abecf6b6ff26ba7066bf75cba3477",
-  "notes": "1. Bảo mật Pre-Release v0.8.62: SoftAP Wi-Fi Transfer bật WPA2-PSK + PIN phiên, chặn dot-dir/backup nhạy cảm; gỡ nạp .luac không chữ ký từ SD; bổ sung chống downgrade & xác nhận OTA trễ 12s sau boot ổn định (kèm hỗ trợ Ed25519).\n2. Sandbox & kết nối an toàn: watchdog Lua không nuốt bởi pcall, SSRF kiểm IP nhị phân + DNS, MCP fail-closed & kiểm đường dẫn audiobook, OPDS/KOSync/zHub/zAI/Ink Space tắt auto-redirect & kiểm HTTPS prod, khóa Web Sim LAN bằng token.\n3. Sửa lỗi bộ nhớ & parser: vá crash_note.c copy desc[64] + xóa magic mọi bản build; sửa tràn số 32-bit zDict/Reading Day, PDF re-entrancy/ObjStm//Length depth/Form cap, MOBI HUFFCDIC budget, PNG libpng limits & race app_comic; kẹp frame stack dưới 4 KB (max 3,168 B).\n4. Kế thừa trọn vẹn v0.8.61: mực mịn GL20/GL19/DU18, sửa dính đồng hồ Home, loa ngoài/BT BH1098G, thanh công cụ truyện tranh Tabler và bộ kiểm thử TinyML Suite 26.",
-  "size": 4970064
+  "url": "https://zmuc.zit.io.vn/releases/v0.8.68/zMuc_metalio47_firmware.bin",
+  "sha256": "693b6db62ccd63b493c1fa3609c48c65d44263bfd986acaa6504d2a77a00d8c6",
+  "notes": "1. Dàn đều hai bên: khoảng cách giữa các chữ tự co giãn, chữ không còn rớt xuống để lại dòng thưa.\n2. Mở sách nhanh hơn, có dòng báo \"Đang mở sách\" ở góc trên bên phải.\n3. Giao diện Nổi và Lặng phủ kín mọi màn: trình đọc, hộp thoại, trình nghe, cài đặt, kết nối máy tính.\n4. Nét mực Thanh, Sắc, Đậm; cỡ chữ mặc định 50; chọn phông bằng danh sách thả xuống.\n5. Giảm nháy khi chuyển màn, sửa lỗi tự khởi động lại khi đổi phông.\n6. Tra từ nhanh, lối tắt cạnh trái, ba kiểu tủ sách và tiết kiệm pin khi đọc.",
+  "size": 4995536,
+  "ota_signature": "b7f64ed3bd9d48271db2b85db5d1d2c4f4c9fb66e45c03b2e877a7629d3ddf0bd9b3b42ac276b4f1018d9c7fe6ad92e103e0fbdb78bcac5a9f6d054cae3ab00b",
+  "ota_key_id": "zmuc-ota-2026-v1"
 }
